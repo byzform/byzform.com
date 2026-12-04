@@ -1,0 +1,1909 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ByzForm//IT tender deadlines CZ//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ByzForm IT tender deadlines Czechia
+X-WR-CALDESC:Offer deadlines of open IT tenders (EU TED) - byzform.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:752230-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Dodávka systému VR pro taktický výcvik policistů
+DESCRIPTION:Buyer: Krajské ředitelství policie Pardubického kraje. E
+ stimated value: 3\,719\,008 CZK. Offer deadline: 2026-12-04. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/752230-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/752230-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:759857-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: RUK – BO – Hromadný svolávací a informační sy
+ stém
+DESCRIPTION:Buyer: Univerzita Karlova. Estimated value: 8\,000\,000 CZK.
+  Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/d
+ etail/759857-2026 . Worried about qualification traps? Free check of thi
+ s tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/759857-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:770594-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: PQ 2027 – prodej vstupenek a odbavení návštěvní
+ ků
+DESCRIPTION:Buyer: Národní institut pro kulturu. Estimated value: 800\
+ ,000 CZK. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/770594-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/770594-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:796909-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Zvýšení kyberbezpečnosti v NMB – technologie II
+DESCRIPTION:Buyer: Nemocnice Milosrdných bratří\, příspěvková org
+ anizace. Estimated value: 22\,380\,367 CZK. Offer deadline: 2026-12-04. 
+ Notice: https://ted.europa.eu/en/notice/-/detail/796909-2026 . Worried a
+ bout qualification traps? Free check of this tender: https://byzform.com
+ /
+URL:https://ted.europa.eu/en/notice/-/detail/796909-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:810029-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Rozšíření licencí a základní podpory k provozov
+ ané platformě pro virtualizaci aplikací a desktopů na MHMP
+DESCRIPTION:Buyer: HLAVNÍ MĚSTO PRAHA. Estimated value: 42\,512\,414 C
+ ZK. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/
+ -/detail/810029-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/810029-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825347-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Dodávka serverové\, SAN a zálohovací infrastruktury
+DESCRIPTION:Buyer: Technologie hlavního města Prahy\, a.s.. Estimated 
+ value: 25\,300\,000 CZK. Offer deadline: 2026-12-04. Notice: https://ted
+ .europa.eu/en/notice/-/detail/825347-2026 . Worried about qualification 
+ traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/825347-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:829533-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Disková pole a platforma ochrany dat pro zajištění
+  provozu systémů 2026
+DESCRIPTION:Buyer: Krajská zdravotní\, a.s.. Estimated value: 1 CZK. O
+ ffer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/829533-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/829533-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:748122-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Zajištění komunikace a zabezpečení přebíracích
+  míst (VOLBY 4)
+DESCRIPTION:Buyer: Český statistický úřad. Estimated value: 55\,000
+ \,000 CZK. Offer deadline: 2026-12-07. Notice: https://ted.europa.eu/en/
+ notice/-/detail/748122-2026 . Worried about qualification traps? Free ch
+ eck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/748122-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:754649-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Zajištění expertních a provozních služeb síťov
+ é infrastruktury
+DESCRIPTION:Buyer: Česká správa sociálního zabezpečení. Estimated
+  value: 147\,000\,000 CZK. Offer deadline: 2026-12-07. Notice: https://t
+ ed.europa.eu/en/notice/-/detail/754649-2026 . Worried about qualificatio
+ n traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/754649-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:761410-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Obnova technologického centra Královéhradeckého kr
+ aje 2026 II
+DESCRIPTION:Buyer: Královéhradecký kraj. Estimated value: 156\,582\,6
+ 64 CZK. Offer deadline: 2026-12-07. Notice: https://ted.europa.eu/en/not
+ ice/-/detail/761410-2026 . Worried about qualification traps? Free check
+  of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/761410-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:761841-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: NÁKUP SOFTWAROVÝCH LICENCÍ MICROSOFT
+DESCRIPTION:Buyer: Nemocnice Havlíčkův Brod\, příspěvková organiz
+ ace. Estimated value: 4\,250\,000 CZK. Offer deadline: 2026-12-07. Notic
+ e: https://ted.europa.eu/en/notice/-/detail/761841-2026 . Worried about 
+ qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/761841-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:765512-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: LF/ÚMTM/UPOL – Dodávka AI serveru
+DESCRIPTION:Buyer: Univerzita Palackého v Olomouci. Estimated value: 5\
+ ,000\,000 CZK. Offer deadline: 2026-12-07. Notice: https://ted.europa.eu
+ /en/notice/-/detail/765512-2026 . Worried about qualification traps? Fre
+ e check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/765512-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:766090-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Dodávka\, implementace a podpora nástroje pro Automa
+ tizované ověřování zabezpečení (ASV – Automated Security V
+DESCRIPTION:Buyer: Dopravní podnik hl. m. Prahy\, akciová společnost.
+  Estimated value: n/a. Offer deadline: 2026-12-07. Notice: https://ted.e
+ uropa.eu/en/notice/-/detail/766090-2026 . Worried about qualification tr
+ aps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/766090-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:766527-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Dodávka IT techniky pro zabezpečení projektu Velux
+DESCRIPTION:Buyer: Střední pedagogická škola a Střední odborná š
+ kola Kladno\, příspěvková organizace. Estimated value: 4\,785\,000 C
+ ZK. Offer deadline: 2026-12-07. Notice: https://ted.europa.eu/en/notice/
+ -/detail/766527-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/766527-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:767163-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Pronájem licencí firmy Microsoft Campus-EES na obdob
+ í 2027-2029
+DESCRIPTION:Buyer: Ministerstvo obrany. Estimated value: n/a. Offer dead
+ line: 2026-12-07. Notice: https://ted.europa.eu/en/notice/-/detail/76716
+ 3-2026 . Worried about qualification traps? Free check of this tender: h
+ ttps://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/767163-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:770749-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Výměna stávajících vodoměrů a ITN\, instalace o
+ dečtových sběrnic\, poskytování služeb portálu a rozúčtování 
+ SV
+DESCRIPTION:Buyer: Statutární město Brno\, městská část Brno – 
+ Nový Lískovec. Estimated value: 6\,000\,000 CZK. Offer deadline: 2026-
+ 12-07. Notice: https://ted.europa.eu/en/notice/-/detail/770749-2026 . Wo
+ rried about qualification traps? Free check of this tender: https://byzf
+ orm.com/
+URL:https://ted.europa.eu/en/notice/-/detail/770749-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:774013-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Poskytování služeb Údržba a podpora systému cert
+ ifikační autority PostSignum
+DESCRIPTION:Buyer: Česká pošta\, s.p.. Estimated value: 8\,000\,000 C
+ ZK. Offer deadline: 2026-12-07. Notice: https://ted.europa.eu/en/notice/
+ -/detail/774013-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/774013-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:774032-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Provozní podpora a údržba systému L-BIS
+DESCRIPTION:Buyer: Zařízení služeb pro Ministerstvo vnitra. Estimate
+ d value: 3\,189\,600 CZK. Offer deadline: 2026-12-07. Notice: https://te
+ d.europa.eu/en/notice/-/detail/774032-2026 . Worried about qualification
+  traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/774032-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:820426-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: NÁKUP SOFTWAROVÝCH LICENCÍ MICROSOFT
+DESCRIPTION:Buyer: Nemocnice Havlíčkův Brod\, příspěvková organiz
+ ace. Estimated value: 4\,250\,000 CZK. Offer deadline: 2026-12-07. Notic
+ e: https://ted.europa.eu/en/notice/-/detail/820426-2026 . Worried about 
+ qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/820426-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:829917-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Zajištění odborných architektonických služeb pro
+  podporu digitalizace MHMP
+DESCRIPTION:Buyer: HLAVNÍ MĚSTO PRAHA. Estimated value: n/a. Offer dea
+ dline: 2026-12-07. Notice: https://ted.europa.eu/en/notice/-/detail/8299
+ 17-2026 . Worried about qualification traps? Free check of this tender: 
+ https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/829917-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:753081-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Podpora programového vybavení Oracle CSS
+DESCRIPTION:Buyer: VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY
+ . Estimated value: n/a. Offer deadline: 2026-12-08. Notice: https://ted.
+ europa.eu/en/notice/-/detail/753081-2026 . Worried about qualification t
+ raps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/753081-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:764285-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Zvýšení kybernetické bezpečnosti SSHMP – Centr
+ ální detekce\, reakce a ochrana dat
+DESCRIPTION:Buyer: Správa služeb hlavního města Prahy. Estimated val
+ ue: n/a. Offer deadline: 2026-12-08. Notice: https://ted.europa.eu/en/no
+ tice/-/detail/764285-2026 . Worried about qualification traps? Free chec
+ k of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/764285-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:778973-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Provozní podpora ekonomicko-provozního systému ČVU
+ T v oblasti speciálních ekonomicko-provozních aplikací pro o
+DESCRIPTION:Buyer: České vysoké učení technické v Praze. Estimated
+  value: 6\,115\,000 CZK. Offer deadline: 2026-12-08. Notice: https://ted
+ .europa.eu/en/notice/-/detail/778973-2026 . Worried about qualification 
+ traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/778973-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780499-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: UTB – Obnova a rozšíření serverové infrastruktu
+ ry
+DESCRIPTION:Buyer: Univerzita Tomáše Bati ve Zlíně. Estimated value:
+  17\,000\,000 CZK. Offer deadline: 2026-12-08. Notice: https://ted.europ
+ a.eu/en/notice/-/detail/780499-2026 . Worried about qualification traps?
+  Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/780499-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:810505-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Zajištění obnovy licencí pro technologii Rapid7
+DESCRIPTION:Buyer: HLAVNÍ MĚSTO PRAHA. Estimated value: 6\,194\,077 CZ
+ K. Offer deadline: 2026-12-08. Notice: https://ted.europa.eu/en/notice/-
+ /detail/810505-2026 . Worried about qualification traps? Free check of t
+ his tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/810505-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:825474-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Deadline: Podpora a rozvoj APV pro pojistné dávky – 2026+
+DESCRIPTION:Buyer: Ministerstvo práce a sociálních věcí. Estimated 
+ value: 160\,054\,140 CZK. Offer deadline: 2026-12-08. Notice: https://te
+ d.europa.eu/en/notice/-/detail/825474-2026 . Worried about qualification
+  traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/825474-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:778069-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Ekonomický informační systém [2026]
+DESCRIPTION:Buyer: Masarykův onkologický ústav. Estimated value: 61\,
+ 250\,000 CZK. Offer deadline: 2026-12-09. Notice: https://ted.europa.eu/
+ en/notice/-/detail/778069-2026 . Worried about qualification traps? Free
+  check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/778069-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:820143-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Zajištění přechodu HCL Domino Complete Collaborati
+ on pod subskripční licenční model
+DESCRIPTION:Buyer: Ministerstvo spravedlnosti. Estimated value: 0 CZK. O
+ ffer deadline: 2026-12-09. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/820143-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/820143-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:768829-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Pořízení a instalace virtualizačních serverů a l
+ icencí
+DESCRIPTION:Buyer: Zlínský kraj. Estimated value: 11\,600\,000 CZK. Of
+ fer deadline: 2026-12-10. Notice: https://ted.europa.eu/en/notice/-/deta
+ il/768829-2026 . Worried about qualification traps? Free check of this t
+ ender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/768829-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773386-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Stravovací informační systém pro pacientskou a zam
+ ěstnaneckou stravu
+DESCRIPTION:Buyer: Fakultní nemocnice Olomouc. Estimated value: 5\,381\
+ ,400 CZK. Offer deadline: 2026-12-10. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/773386-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/773386-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:778741-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Dodávka\, implementace a podpora nástroje pro Automa
+ tizované ověřování zabezpečení (ASV – Automated Security V
+DESCRIPTION:Buyer: Dopravní podnik hl. m. Prahy\, akciová společnost.
+  Estimated value: n/a. Offer deadline: 2026-12-10. Notice: https://ted.e
+ uropa.eu/en/notice/-/detail/778741-2026 . Worried about qualification tr
+ aps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/778741-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:781456-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Podpora produktů ORACLE
+DESCRIPTION:Buyer: ČEPRO\, a.s.. Estimated value: n/a. Offer deadline: 
+ 2026-12-10. Notice: https://ted.europa.eu/en/notice/-/detail/781456-2026
+  . Worried about qualification traps? Free check of this tender: https:/
+ /byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/781456-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:782829-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Dodávka a zavedení síťové behaviorální analýzy
+DESCRIPTION:Buyer: Fakultní nemocnice Ostrava. Estimated value: 14\,126
+ \,341 CZK. Offer deadline: 2026-12-10. Notice: https://ted.europa.eu/en/
+ notice/-/detail/782829-2026 . Worried about qualification traps? Free ch
+ eck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/782829-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:808960-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Nákup cloudových produktů SAP pro projekt EKIS/ISoSS
+DESCRIPTION:Buyer: Národní agentura pro komunikační a informační t
+ echnologie\, s. p.. Estimated value: n/a. Offer deadline: 2026-12-10. No
+ tice: https://ted.europa.eu/en/notice/-/detail/808960-2026 . Worried abo
+ ut qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/808960-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:768238-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: „eHealth a interoperabilita Zdravotnické záchrann
+ é služby Pardubického kraje“
+DESCRIPTION:Buyer: Zdravotnická záchranná služba Pardubického kraje
+ . Estimated value: 25\,444\,000 CZK. Offer deadline: 2026-12-11. Notice:
+  https://ted.europa.eu/en/notice/-/detail/768238-2026 . Worried about qu
+ alification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/768238-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:779231-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Technická podpora (maintenance) software MARIE PACS
+DESCRIPTION:Buyer: Fakultní nemocnice Motol a Homolka. Estimated value:
+  12\,379\,600 CZK. Offer deadline: 2026-12-11. Notice: https://ted.europ
+ a.eu/en/notice/-/detail/779231-2026 . Worried about qualification traps?
+  Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/779231-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:782787-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: UTB - Výpočetní server - FAI
+DESCRIPTION:Buyer: Univerzita Tomáše Bati ve Zlíně. Estimated value:
+  730\,000 CZK. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu
+ /en/notice/-/detail/782787-2026 . Worried about qualification traps? Fre
+ e check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/782787-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783149-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Kyberbezpečnost přístrojové techniky Nemocnice Nov
+ é Město na Moravě
+DESCRIPTION:Buyer: Nemocnice Nové Město na Moravě\, příspěvková o
+ rganizace. Estimated value: 14\,363\,110 CZK. Offer deadline: 2026-12-11
+ . Notice: https://ted.europa.eu/en/notice/-/detail/783149-2026 . Worried
+  about qualification traps? Free check of this tender: https://byzform.c
+ om/
+URL:https://ted.europa.eu/en/notice/-/detail/783149-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783656-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Kyberbezpečnost přístrojové techniky Nemocnice Pel
+ hřimov
+DESCRIPTION:Buyer: Nemocnice Pelhřimov\, příspěvková organizace. Es
+ timated value: 14\,363\,110 CZK. Offer deadline: 2026-12-11. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/783656-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/783656-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:785670-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Smluvní zajištění licencí\, aplikační podpora a
+  rozvoj nemocničního systému pro provozy ZZMS
+DESCRIPTION:Buyer: Zdravotnická zařízení Ministerstva spravedlnosti.
+  Estimated value: 6\,988\,400 CZK. Offer deadline: 2026-12-11. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/785670-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/785670-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:788759-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Licence a servisní podpora personálního a mzdového
+  informačního systému pro FN HK 2
+DESCRIPTION:Buyer: Fakultní nemocnice Hradec Králové. Estimated value
+ : n/a. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu/en/noti
+ ce/-/detail/788759-2026 . Worried about qualification traps? Free check 
+ of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/788759-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:835709-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Rekonstrukce a modernizace Interaktivní expozice a In
+ formačního střediska v Domě Českého Švýcarska v Krásné Lí
+DESCRIPTION:Buyer: Město Krásná Lípa. Estimated value: 12\,513\,791 
+ CZK. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu/en/notice
+ /-/detail/835709-2026 . Worried about qualification traps? Free check of
+  this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/835709-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:766289-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: KHS Středočeského kraje – rozvoj digitální infr
+ astruktury: Serverová a síťová infrastruktura
+DESCRIPTION:Buyer: Krajská hygienická stanice Středočeského kraje s
+ e sídlem v Praze. Estimated value: 4\,065\,000 CZK. Offer deadline: 202
+ 6-12-14. Notice: https://ted.europa.eu/en/notice/-/detail/766289-2026 . 
+ Worried about qualification traps? Free check of this tender: https://by
+ zform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/766289-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:770739-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Technická podpora a rozvoj Cizineckého informačníh
+ o systému a Agendového informačního systému cizinců - Rámcov
+DESCRIPTION:Buyer: Ministerstvo vnitra. Estimated value: 166\,200\,000 C
+ ZK. Offer deadline: 2026-12-14. Notice: https://ted.europa.eu/en/notice/
+ -/detail/770739-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/770739-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780131-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Informační systém pro Stomatologii II.
+DESCRIPTION:Buyer: Fakultní nemocnice Olomouc. Estimated value: 5\,755\
+ ,900 CZK. Offer deadline: 2026-12-14. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/780131-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/780131-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:786539-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Interoperabilita Nemocnice Jablonec nad Nisou\, p.o.
+DESCRIPTION:Buyer: Nemocnice Jablonec nad Nisou\, p.o.. Estimated value:
+  34\,900\,000 CZK. Offer deadline: 2026-12-14. Notice: https://ted.europ
+ a.eu/en/notice/-/detail/786539-2026 . Worried about qualification traps?
+  Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/786539-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:791880-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: VLRZ - nákup serveru pro management logů
+DESCRIPTION:Buyer: Vojenská lázeňská a rekreační zařízení\, př
+ íspěvková organizace. Estimated value: n/a. Offer deadline: 2026-12-1
+ 4. Notice: https://ted.europa.eu/en/notice/-/detail/791880-2026 . Worrie
+ d about qualification traps? Free check of this tender: https://byzform.
+ com/
+URL:https://ted.europa.eu/en/notice/-/detail/791880-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:792442-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Poskytování certifikačních služeb kvalifikovaným
+  poskytovatelem služeb vytvářejících důvěru podle nařízení (EU
+DESCRIPTION:Buyer: Fakultní nemocnice Plzeň. Estimated value: 18\,000\
+ ,000 CZK. Offer deadline: 2026-12-14. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/792442-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/792442-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:822188-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Údržba a vývoj front-endu webových aplikací Česk
+ ého rozhlasu na platformě Drupal.
+DESCRIPTION:Buyer: ČESKÝ ROZHLAS. Estimated value: n/a. Offer deadline
+ : 2026-12-14. Notice: https://ted.europa.eu/en/notice/-/detail/822188-20
+ 26 . Worried about qualification traps? Free check of this tender: https
+ ://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/822188-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:839370-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Pořízení a instalace virtualizačních serverů a l
+ icencí
+DESCRIPTION:Buyer: Zlínský kraj. Estimated value: 11\,600\,000 CZK. Of
+ fer deadline: 2026-12-14. Notice: https://ted.europa.eu/en/notice/-/deta
+ il/839370-2026 . Worried about qualification traps? Free check of this t
+ ender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/839370-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773729-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: BHD-Dobíjecí infrastruktura-realizace
+DESCRIPTION:Buyer: ČEPS\, a.s.. Estimated value: n/a. Offer deadline: 2
+ 026-12-15. Notice: https://ted.europa.eu/en/notice/-/detail/773729-2026 
+ . Worried about qualification traps? Free check of this tender: https://
+ byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/773729-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780645-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Pořízení serveru s operačním systémem
+DESCRIPTION:Buyer: Ministerstvo vnitra. Estimated value: 1\,490\,009 CZK
+ . Offer deadline: 2026-12-15. Notice: https://ted.europa.eu/en/notice/-/
+ detail/780645-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/780645-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780895-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Rozšíření licencí a funkcionalit existujícího a
+ ntimalwarového řešení FN Brno
+DESCRIPTION:Buyer: Fakultní nemocnice Brno. Estimated value: n/a. Offer
+  deadline: 2026-12-15. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 780895-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/780895-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:781450-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Zkvalitnění výuky na Gymnázium Josefa Jungmanna Li
+ toměřice p.o.\, v rámci programu Spravedlivá transformace
+DESCRIPTION:Buyer: Gymnázium Josefa Jungmanna\, Litoměřice\, Svojsík
+ ova 1\, příspěvková organizace. Estimated value: 11\,314\,020 CZK. O
+ ffer deadline: 2026-12-15. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/781450-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/781450-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:787883-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Konektivita ZŠ Postoloprty
+DESCRIPTION:Buyer: Město Postoloprty. Estimated value: 13\,970\,000 CZK
+ . Offer deadline: 2026-12-15. Notice: https://ted.europa.eu/en/notice/-/
+ detail/787883-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/787883-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:789631-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: VDIP-2026 – Předplatné licencí Omnissa Horizon 8 
+ Enterprise
+DESCRIPTION:Buyer: Nejvyšší kontrolní úřad. Estimated value: n/a. 
+ Offer deadline: 2026-12-15. Notice: https://ted.europa.eu/en/notice/-/de
+ tail/789631-2026 . Worried about qualification traps? Free check of this
+  tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/789631-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:794966-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Softwary využívající algoritmy umělé inteligence
+  pro klinickou praxi
+DESCRIPTION:Buyer: Fakultní nemocnice u sv. Anny v Brně. Estimated val
+ ue: 1\,800\,000 CZK. Offer deadline: 2026-12-15. Notice: https://ted.eur
+ opa.eu/en/notice/-/detail/794966-2026 . Worried about qualification trap
+ s? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/794966-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815076-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Antiphishingová platforma
+DESCRIPTION:Buyer: Moravskoslezské datové centrum\, příspěvková or
+ ganizace. Estimated value: 3\,630\,000 CZK. Offer deadline: 2026-12-15. 
+ Notice: https://ted.europa.eu/en/notice/-/detail/815076-2026 . Worried a
+ bout qualification traps? Free check of this tender: https://byzform.com
+ /
+URL:https://ted.europa.eu/en/notice/-/detail/815076-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:742923-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Systém HBK – Analýza a projekce finanční pozice 
+ a ukazatelů
+DESCRIPTION:Buyer: Národní rozvojová banka\, a.s.. Estimated value: 2
+ 0\,510\,000 CZK. Offer deadline: 2026-12-16. Notice: https://ted.europa.
+ eu/en/notice/-/detail/742923-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/742923-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:783022-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Rozšíření ekonomického informačního systému a 
+ zajištění jeho podpory
+DESCRIPTION:Buyer: Krajská nemocnice Liberec\, a.s.. Estimated value: 1
+ 4\,220\,770 CZK. Offer deadline: 2026-12-16. Notice: https://ted.europa.
+ eu/en/notice/-/detail/783022-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/783022-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:787613-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Modernizace datové infrastruktury NCTEKK pro boj s ky
+ berkriminalitou
+DESCRIPTION:Buyer: Ministerstvo vnitra. Estimated value: 7\,419\,124 CZK
+ . Offer deadline: 2026-12-16. Notice: https://ted.europa.eu/en/notice/-/
+ detail/787613-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/787613-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:790446-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Dodávka a instalace ETCS do lokomotiv 750 společnost
+ i Východočeská dráha s.r.o.
+DESCRIPTION:Buyer: Východočeská dráha s.r.o.. Estimated value: 51\,4
+ 27\,777 CZK. Offer deadline: 2026-12-16. Notice: https://ted.europa.eu/e
+ n/notice/-/detail/790446-2026 . Worried about qualification traps? Free 
+ check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/790446-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:831591-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Zajištění servisní podpory pro zařízení Palo Al
+ to Networks
+DESCRIPTION:Buyer: ČESKÁ TELEVIZE. Estimated value: 5\,588\,000 CZK. O
+ ffer deadline: 2026-12-16. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/831591-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/831591-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:833322-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Poskytování certifikačních služeb kvalifikovaným
+  poskytovatelem služeb vytvářejících důvěru podle nařízení (EU
+DESCRIPTION:Buyer: Fakultní nemocnice Plzeň. Estimated value: 18\,000\
+ ,000 CZK. Offer deadline: 2026-12-16. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/833322-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/833322-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:840040-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Ekonomický informační systém [2026]
+DESCRIPTION:Buyer: Masarykův onkologický ústav. Estimated value: 61\,
+ 250\,000 CZK. Offer deadline: 2026-12-16. Notice: https://ted.europa.eu/
+ en/notice/-/detail/840040-2026 . Worried about qualification traps? Free
+  check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/840040-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:795261-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Elektronický systém spisové služby
+DESCRIPTION:Buyer: Dopravní podnik hl. m. Prahy\, akciová společnost.
+  Estimated value: 35\,500\,000 CZK. Offer deadline: 2026-12-17. Notice: 
+ https://ted.europa.eu/en/notice/-/detail/795261-2026 . Worried about qua
+ lification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/795261-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:797127-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Informace o pracovních a mzdových podmínkách sjedn
+ aných v kolektivních smlouvách v letech 2027 ‒ 2029
+DESCRIPTION:Buyer: Ministerstvo práce a sociálních věcí. Estimated 
+ value: 6\,630\,000 CZK. Offer deadline: 2026-12-17. Notice: https://ted.
+ europa.eu/en/notice/-/detail/797127-2026 . Worried about qualification t
+ raps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/797127-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811213-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Provoz serverové infrastruktury SPÚ v datových cent
+ rech
+DESCRIPTION:Buyer: Státní pozemkový úřad. Estimated value: 70\,000\
+ ,000 CZK. Offer deadline: 2026-12-17. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/811213-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/811213-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:831698-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Rámcová dohoda na dodávky licencí\, podpory\, HW a
+  služeb k produktům OpenText
+DESCRIPTION:Buyer: Národní agentura pro komunikační a informační t
+ echnologie\, s. p.. Estimated value: n/a. Offer deadline: 2026-12-17. No
+ tice: https://ted.europa.eu/en/notice/-/detail/831698-2026 . Worried abo
+ ut qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/831698-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:833192-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Konektivita ZŠ Postoloprty
+DESCRIPTION:Buyer: Město Postoloprty. Estimated value: 13\,970\,000 CZK
+ . Offer deadline: 2026-12-17. Notice: https://ted.europa.eu/en/notice/-/
+ detail/833192-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/833192-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:798387-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Interaktivní střelecký systém - opakované vyhlá
+ šení
+DESCRIPTION:Buyer: VÍTKOVICE ARÉNA\, a.s.. Estimated value: 9\,000\,00
+ 0 CZK. Offer deadline: 2026-12-18. Notice: https://ted.europa.eu/en/noti
+ ce/-/detail/798387-2026 . Worried about qualification traps? Free check 
+ of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/798387-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:805161-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Prodloužení podpory HW Huawei na rok 2027
+DESCRIPTION:Buyer: Digitální a informační agentura. Estimated value:
+  4\,800\,000 CZK. Offer deadline: 2026-12-18. Notice: https://ted.europa
+ .eu/en/notice/-/detail/805161-2026 . Worried about qualification traps? 
+ Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/805161-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:833182-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Rámcová dohoda na dodávky licencí\, podpory\, HW a
+  služeb k produktům OpenText
+DESCRIPTION:Buyer: Národní agentura pro komunikační a informační t
+ echnologie\, s. p.. Estimated value: n/a. Offer deadline: 2026-12-18. No
+ tice: https://ted.europa.eu/en/notice/-/detail/833182-2026 . Worried abo
+ ut qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/833182-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:833887-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Prodloužení podpory HW Huawei na rok 2027
+DESCRIPTION:Buyer: Digitální a informační agentura. Estimated value:
+  4\,800\,000 CZK. Offer deadline: 2026-12-18. Notice: https://ted.europa
+ .eu/en/notice/-/detail/833887-2026 . Worried about qualification traps? 
+ Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/833887-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:789545-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Deadline: SW pro surveillance infekcí spojených se zdravotní 
+ péčí
+DESCRIPTION:Buyer: Fakultní nemocnice Motol a Homolka. Estimated value:
+  6\,000\,000 CZK. Offer deadline: 2026-12-20. Notice: https://ted.europa
+ .eu/en/notice/-/detail/789545-2026 . Worried about qualification traps? 
+ Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/789545-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:764273-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Rozšíření nástroje na řízení zranitelností pr
+ o IT i OT
+DESCRIPTION:Buyer: Ředitelství silnic a dálnic s. p.. Estimated value
+ : 15\,000\,000 CZK. Offer deadline: 2026-12-21. Notice: https://ted.euro
+ pa.eu/en/notice/-/detail/764273-2026 . Worried about qualification traps
+ ? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/764273-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:772866-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Rozšíření a podpora DWDM
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: 38\,550\,41
+ 3 CZK. Offer deadline: 2026-12-21. Notice: https://ted.europa.eu/en/noti
+ ce/-/detail/772866-2026 . Worried about qualification traps? Free check 
+ of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/772866-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780665-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Dodávka systému elektronické spisové služby a pos
+ kytování služeb jeho podpory a rozvoje pro SFDI II
+DESCRIPTION:Buyer: Státní fond dopravní infrastruktury. Estimated val
+ ue: 9\,300\,000 CZK. Offer deadline: 2026-12-21. Notice: https://ted.eur
+ opa.eu/en/notice/-/detail/780665-2026 . Worried about qualification trap
+ s? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/780665-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:788812-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Podpora a údržba informačního systému HELIOS
+DESCRIPTION:Buyer: MERO ČR\, a.s.. Estimated value: 7\,000\,000 CZK. Of
+ fer deadline: 2026-12-21. Notice: https://ted.europa.eu/en/notice/-/deta
+ il/788812-2026 . Worried about qualification traps? Free check of this t
+ ender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/788812-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:793960-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Rámcová dohoda: SOP 2027+
+DESCRIPTION:Buyer: Regionální organizátor pražské integrované dopr
+ avy (ROPID). Estimated value: n/a. Offer deadline: 2026-12-21. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/793960-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/793960-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:806547-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Ochrana zařízení proti malware a zajištění vidit
+ elnosti útoků využívajících služeb DNS
+DESCRIPTION:Buyer: Fakultní nemocnice Ostrava. Estimated value: 7\,727\
+ ,030 CZK. Offer deadline: 2026-12-21. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/806547-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/806547-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:810949-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Kyberbezpečnost přístrojové techniky Nemocnice Pel
+ hřimov
+DESCRIPTION:Buyer: Nemocnice Pelhřimov\, příspěvková organizace. Es
+ timated value: 14\,363\,110 CZK. Offer deadline: 2026-12-21. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/810949-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/810949-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814121-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Kyberbezpečnost přístrojové techniky Nemocnice Nov
+ é Město na Moravě
+DESCRIPTION:Buyer: Nemocnice Nové Město na Moravě\, příspěvková o
+ rganizace. Estimated value: 14\,363\,110 CZK. Offer deadline: 2026-12-21
+ . Notice: https://ted.europa.eu/en/notice/-/detail/814121-2026 . Worried
+  about qualification traps? Free check of this tender: https://byzform.c
+ om/
+URL:https://ted.europa.eu/en/notice/-/detail/814121-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:831224-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Vývoj front-endu webových prezentací v CMS Diego a 
+ dalších ad-hoc webů ČRo
+DESCRIPTION:Buyer: ČESKÝ ROZHLAS. Estimated value: n/a. Offer deadline
+ : 2026-12-21. Notice: https://ted.europa.eu/en/notice/-/detail/831224-20
+ 26 . Worried about qualification traps? Free check of this tender: https
+ ://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/831224-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:793164-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Správa konfigurací firewallů Checkpoint
+DESCRIPTION:Buyer: Technická správa komunikací hl. m. Prahy\, a.s.. E
+ stimated value: 3\,000\,000 CZK. Offer deadline: 2026-12-22. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/793164-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/793164-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:794930-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Správa konfigurací aktivních prvků LAN a WLAN
+DESCRIPTION:Buyer: Technická správa komunikací hl. m. Prahy\, a.s.. E
+ stimated value: 2\,600\,000 CZK. Offer deadline: 2026-12-22. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/794930-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/794930-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:799556-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Manažerský informační systém II.
+DESCRIPTION:Buyer: Fakultní nemocnice Brno. Estimated value: n/a. Offer
+  deadline: 2026-12-22. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 799556-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/799556-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:812189-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Vybudování redundantních datových center s vysokou
+  dostupností
+DESCRIPTION:Buyer: Centrum kardiovaskulární a transplantační chirurg
+ ie Brno. Estimated value: 200\,000\,000 CZK. Offer deadline: 2026-12-22.
+  Notice: https://ted.europa.eu/en/notice/-/detail/812189-2026 . Worried 
+ about qualification traps? Free check of this tender: https://byzform.co
+ m/
+URL:https://ted.europa.eu/en/notice/-/detail/812189-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813456-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Brand Protection II
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: 407\,600 EU
+ R. Offer deadline: 2026-12-22. Notice: https://ted.europa.eu/en/notice/-
+ /detail/813456-2026 . Worried about qualification traps? Free check of t
+ his tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/813456-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814134-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Dodávka řešení pro intenzivní výpočty II_(2)
+DESCRIPTION:Buyer: Ostravská univerzita. Estimated value: 5\,605\,600 C
+ ZK. Offer deadline: 2026-12-22. Notice: https://ted.europa.eu/en/notice/
+ -/detail/814134-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/814134-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:841901-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Stravovací informační systém pro pacientskou a zam
+ ěstnaneckou stravu
+DESCRIPTION:Buyer: Fakultní nemocnice Olomouc. Estimated value: 5\,381\
+ ,400 CZK. Offer deadline: 2026-12-22. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/841901-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/841901-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811789-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Zvýšení kyberbezpečnosti v NMB – technologie II
+DESCRIPTION:Buyer: Nemocnice Milosrdných bratří\, příspěvková org
+ anizace. Estimated value: 22\,380\,367 CZK. Offer deadline: 2026-12-23. 
+ Notice: https://ted.europa.eu/en/notice/-/detail/811789-2026 . Worried a
+ bout qualification traps? Free check of this tender: https://byzform.com
+ /
+URL:https://ted.europa.eu/en/notice/-/detail/811789-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:813679-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Deadline: Pořízení a implementace integrovaného řešení ED
+ R/XDR a SIEM
+DESCRIPTION:Buyer: Fakultní nemocnice Plzeň. Estimated value: 76\,000\
+ ,000 CZK. Offer deadline: 2026-12-23. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/813679-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/813679-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:809476-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Pořízení serveru s operačním systémem
+DESCRIPTION:Buyer: Ministerstvo vnitra. Estimated value: 1\,490\,009 CZK
+ . Offer deadline: 2026-12-28. Notice: https://ted.europa.eu/en/notice/-/
+ detail/809476-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/809476-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:812555-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Podpora infrastruktury DC a RP VZP ČR v letech 2027 -
+  2031
+DESCRIPTION:Buyer: VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY
+ . Estimated value: n/a. Offer deadline: 2026-12-28. Notice: https://ted.
+ europa.eu/en/notice/-/detail/812555-2026 . Worried about qualification t
+ raps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/812555-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:815123-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Rozvoj a technická podpora systému Single Window
+DESCRIPTION:Buyer: Generální ředitelství cel. Estimated value: n/a. 
+ Offer deadline: 2026-12-28. Notice: https://ted.europa.eu/en/notice/-/de
+ tail/815123-2026 . Worried about qualification traps? Free check of this
+  tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/815123-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:816124-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Nákup podpory pro servery a zařízení IBM
+DESCRIPTION:Buyer: Státní pokladna Centrum sdílených služeb\, s. p.
+ . Estimated value: 49\,995\,308 CZK. Offer deadline: 2026-12-28. Notice:
+  https://ted.europa.eu/en/notice/-/detail/816124-2026 . Worried about qu
+ alification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/816124-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:816187-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Pořízení technologií pro serverovny v rámci proje
+ ktu: Modernizace ICT
+DESCRIPTION:Buyer: Nemocnice Dačice\, a.s.. Estimated value: n/a. Offer
+  deadline: 2026-12-28. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 816187-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/816187-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:817847-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Dodávka maintenance podpory užívaných zařízení 
+ Cisco a subscripce užívaných produktů Cisco
+DESCRIPTION:Buyer: Generální ředitelství cel. Estimated value: 7\,00
+ 0\,000 CZK. Offer deadline: 2026-12-28. Notice: https://ted.europa.eu/en
+ /notice/-/detail/817847-2026 . Worried about qualification traps? Free c
+ heck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/817847-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:820286-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Servisní podpora informačního systému ALeX pro ÚV
+ N II.
+DESCRIPTION:Buyer: Ústřední vojenská nemocnice - Vojenská fakultní
+  nemocnice Praha. Estimated value: 2\,000\,000 CZK. Offer deadline: 2026
+ -12-28. Notice: https://ted.europa.eu/en/notice/-/detail/820286-2026 . W
+ orried about qualification traps? Free check of this tender: https://byz
+ form.com/
+URL:https://ted.europa.eu/en/notice/-/detail/820286-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:823257-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Zvýšení kyberbezpečnosti v NMB – technologie II
+DESCRIPTION:Buyer: Nemocnice Milosrdných bratří\, příspěvková org
+ anizace. Estimated value: 22\,380\,367 CZK. Offer deadline: 2026-12-28. 
+ Notice: https://ted.europa.eu/en/notice/-/detail/823257-2026 . Worried a
+ bout qualification traps? Free check of this tender: https://byzform.com
+ /
+URL:https://ted.europa.eu/en/notice/-/detail/823257-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:826454-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Poskytování licenční podpory SAP
+DESCRIPTION:Buyer: Česká pošta\, s.p.. Estimated value: 66\,000\,000 
+ CZK. Offer deadline: 2026-12-28. Notice: https://ted.europa.eu/en/notice
+ /-/detail/826454-2026 . Worried about qualification traps? Free check of
+  this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/826454-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827112-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: OIT – OSI SW OS2 (RedHat)
+DESCRIPTION:Buyer: Národní úřad pro kybernetickou a informační bez
+ pečnost. Estimated value: n/a. Offer deadline: 2026-12-28. Notice: http
+ s://ted.europa.eu/en/notice/-/detail/827112-2026 . Worried about qualifi
+ cation traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/827112-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827451-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Zajištění licencí k produktům Microsoft
+DESCRIPTION:Buyer: ČEPRO\, a.s.. Estimated value: 1\,440\,000 EUR. Offe
+ r deadline: 2026-12-28. Notice: https://ted.europa.eu/en/notice/-/detail
+ /827451-2026 . Worried about qualification traps? Free check of this ten
+ der: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/827451-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832148-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Rámcová dohoda na Technickou pomoc I - opakování IV
+DESCRIPTION:Buyer: Technologie hlavního města Prahy\, a.s.. Estimated 
+ value: 8\,000\,000 CZK. Offer deadline: 2026-12-28. Notice: https://ted.
+ europa.eu/en/notice/-/detail/832148-2026 . Worried about qualification t
+ raps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/832148-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:818095-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Deadline: Zajištění kybernetické bezpečnosti pro NSVS SMÚL
+  I. (opakované vyhlášení)
+DESCRIPTION:Buyer: Statutární město Ústí nad Labem. Estimated value
+ : 6\,829\,500 CZK. Offer deadline: 2026-12-29. Notice: https://ted.europ
+ a.eu/en/notice/-/detail/818095-2026 . Worried about qualification traps?
+  Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/818095-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:843759-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:Deadline: Poskytování licenční podpory SAP
+DESCRIPTION:Buyer: Česká pošta\, s.p.. Estimated value: 66\,000\,000 
+ CZK. Offer deadline: 2026-12-29. Notice: https://ted.europa.eu/en/notice
+ /-/detail/843759-2026 . Worried about qualification traps? Free check of
+  this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/843759-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:835088-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Rozšíření HCI Openshift
+DESCRIPTION:Buyer: Státní pokladna Centrum sdílených služeb\, s. p.
+ . Estimated value: 42\,500\,000 CZK. Offer deadline: 2026-12-31. Notice:
+  https://ted.europa.eu/en/notice/-/detail/835088-2026 . Worried about qu
+ alification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/835088-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:823333-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Zlepšení kvality a dostupnosti vzdělávání – Z
+ Š a MŠ Švábenice – AV technika a konektivita
+DESCRIPTION:Buyer: Městys Švábenice. Estimated value: n/a. Offer dead
+ line: 2027-01-04. Notice: https://ted.europa.eu/en/notice/-/detail/82333
+ 3-2026 . Worried about qualification traps? Free check of this tender: h
+ ttps://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/823333-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:824255-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Varovný informační (VIS) a Lokální výstražný s
+ ystém (LVS) města Hradec Králové
+DESCRIPTION:Buyer: Statutární město Hradec Králové. Estimated value
+ : 58\,785\,300 CZK. Offer deadline: 2027-01-04. Notice: https://ted.euro
+ pa.eu/en/notice/-/detail/824255-2026 . Worried about qualification traps
+ ? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/824255-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827218-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: CESNET – Dodávka serverů pro virtualizační platf
+ ormu (2026)
+DESCRIPTION:Buyer: CESNET\, zájmové sdružení právnických osob. Est
+ imated value: 6\,000\,000 CZK. Offer deadline: 2027-01-04. Notice: https
+ ://ted.europa.eu/en/notice/-/detail/827218-2026 . Worried about qualific
+ ation traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/827218-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:828635-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: „Střední průmyslová škola\, Přerov\, Havlíčk
+ ova 2 – Rekonstrukce dílen praktického vyučování“ Strojní vyba
+ vení
+DESCRIPTION:Buyer: Olomoucký kraj. Estimated value: 330\,000 CZK. Offer
+  deadline: 2027-01-04. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 828635-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/828635-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:828964-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Zajištění služeb GSLB (VOLBY 8)
+DESCRIPTION:Buyer: Český statistický úřad. Estimated value: 6\,000\
+ ,000 CZK. Offer deadline: 2027-01-04. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/828964-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/828964-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:831317-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Zajištění licencí k produktům Microsoft
+DESCRIPTION:Buyer: Dům zahraniční spolupráce. Estimated value: n/a. 
+ Offer deadline: 2027-01-04. Notice: https://ted.europa.eu/en/notice/-/de
+ tail/831317-2026 . Worried about qualification traps? Free check of this
+  tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/831317-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:834429-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Zajištění kompletní administrace veřejné zakázk
+ y na pořízení systému elektronické spisové služby
+DESCRIPTION:Buyer: Karlovarský kraj. Estimated value: 2\,000\,000 CZK. 
+ Offer deadline: 2027-01-04. Notice: https://ted.europa.eu/en/notice/-/de
+ tail/834429-2026 . Worried about qualification traps? Free check of this
+  tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/834429-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:834537-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Nákup multispektrálních satelitních dat
+DESCRIPTION:Buyer: Národní lesnický institut. Estimated value: 4\,500
+ \,000 CZK. Offer deadline: 2027-01-04. Notice: https://ted.europa.eu/en/
+ notice/-/detail/834537-2026 . Worried about qualification traps? Free ch
+ eck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/834537-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:841123-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Supply and Deployment of Server Infrastructure for the
+  SLIM Project – 2nd Call Dodávka a instalace serverové i
+DESCRIPTION:Buyer: Česká republika - Česká rozvojová agentura. Esti
+ mated value: 365\,000 USD. Offer deadline: 2027-01-04. Notice: https://t
+ ed.europa.eu/en/notice/-/detail/841123-2026 . Worried about qualificatio
+ n traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/841123-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:799434-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Rozšíření a podpora DWDM
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: 38\,550\,41
+ 3 CZK. Offer deadline: 2027-01-05. Notice: https://ted.europa.eu/en/noti
+ ce/-/detail/799434-2026 . Worried about qualification traps? Free check 
+ of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/799434-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:800309-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: LF/ÚMTM/UPOL – Dodávka AI serveru
+DESCRIPTION:Buyer: Univerzita Palackého v Olomouci. Estimated value: 5\
+ ,000\,000 CZK. Offer deadline: 2027-01-05. Notice: https://ted.europa.eu
+ /en/notice/-/detail/800309-2026 . Worried about qualification traps? Fre
+ e check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/800309-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:805809-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: NADSTAVBOVÉ ŘÍZENÍ SSZ V ČESKÝCH BUDĚJOVICÍCH 
+ – DOPRAVNĚ ZÁVISLÉ ŘÍZENÍ
+DESCRIPTION:Buyer: Statutární město České Budějovice. Estimated va
+ lue: 31\,116\,400 CZK. Offer deadline: 2027-01-05. Notice: https://ted.e
+ uropa.eu/en/notice/-/detail/805809-2026 . Worried about qualification tr
+ aps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/805809-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:808476-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Dodávka systému VR pro taktický výcvik policistů
+DESCRIPTION:Buyer: Krajské ředitelství policie Pardubického kraje. E
+ stimated value: 3\,719\,008 CZK. Offer deadline: 2027-01-05. Notice: htt
+ ps://ted.europa.eu/en/notice/-/detail/808476-2026 . Worried about qualif
+ ication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/808476-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:833391-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Dodávka 6 ks rackových serverů x86 a související 
+ podpory
+DESCRIPTION:Buyer: Státní pokladna Centrum sdílených služeb\, s. p.
+ . Estimated value: 34\,500\,000 CZK. Offer deadline: 2027-01-05. Notice:
+  https://ted.europa.eu/en/notice/-/detail/833391-2026 . Worried about qu
+ alification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/833391-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:835000-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Migrace SharePoint serveru a následná podpora a rozv
+ oj systému
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: 5\,000\,701
+  CZK. Offer deadline: 2027-01-05. Notice: https://ted.europa.eu/en/notic
+ e/-/detail/835000-2026 . Worried about qualification traps? Free check o
+ f this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/835000-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:835396-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: AVL – systém kontroly a monitoringu
+DESCRIPTION:Buyer: Technická správa komunikací hl. m. Prahy\, a.s.. E
+ stimated value: 15\,000\,000 CZK. Offer deadline: 2027-01-05. Notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/835396-2026 . Worried about quali
+ fication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/835396-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:836901-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Zajištění licencí Microsoft 365 pro PO
+DESCRIPTION:Buyer: statutární město Havířov. Estimated value: n/a. 
+ Offer deadline: 2027-01-05. Notice: https://ted.europa.eu/en/notice/-/de
+ tail/836901-2026 . Worried about qualification traps? Free check of this
+  tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/836901-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:840718-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: UTB – Obnova a rozšíření serverové infrastruktu
+ ry
+DESCRIPTION:Buyer: Univerzita Tomáše Bati ve Zlíně. Estimated value:
+  17\,000\,000 CZK. Offer deadline: 2027-01-05. Notice: https://ted.europ
+ a.eu/en/notice/-/detail/840718-2026 . Worried about qualification traps?
+  Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/840718-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811311-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Rámcová dohoda na čerpání služeb Google Cloud Pl
+ atform
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: n/a. Offer 
+ deadline: 2027-01-06. Notice: https://ted.europa.eu/en/notice/-/detail/8
+ 11311-2026 . Worried about qualification traps? Free check of this tende
+ r: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/811311-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:819382-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Centrální monitoring parkovacích objektů
+DESCRIPTION:Buyer: Integrovaná doprava Středočeského kraje\, přísp
+ ěvková organizace. Estimated value: n/a. Offer deadline: 2027-01-06. N
+ otice: https://ted.europa.eu/en/notice/-/detail/819382-2026 . Worried ab
+ out qualification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/819382-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:830015-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Varovný informační (VIS) a Lokální výstražný s
+ ystém (LVS) města Hradec Králové
+DESCRIPTION:Buyer: Statutární město Hradec Králové. Estimated value
+ : 62\,748\,273 CZK. Offer deadline: 2027-01-06. Notice: https://ted.euro
+ pa.eu/en/notice/-/detail/830015-2026 . Worried about qualification traps
+ ? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/830015-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:830658-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Pořízení webové softwarové služby typu OSINT č
+ ást B
+DESCRIPTION:Buyer: Ministerstvo vnitra. Estimated value: n/a. Offer dead
+ line: 2027-01-06. Notice: https://ted.europa.eu/en/notice/-/detail/83065
+ 8-2026 . Worried about qualification traps? Free check of this tender: h
+ ttps://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/830658-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:838854-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Informační systém pro Stomatologii II.
+DESCRIPTION:Buyer: Fakultní nemocnice Olomouc. Estimated value: 5\,755\
+ ,900 CZK. Offer deadline: 2027-01-06. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/838854-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/838854-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:831549-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Technická podpora a subskripce pro zařízení výrob
+ ce Cisco
+DESCRIPTION:Buyer: Česká národní banka. Estimated value: 5\,700\,000
+  CZK. Offer deadline: 2027-01-07. Notice: https://ted.europa.eu/en/notic
+ e/-/detail/831549-2026 . Worried about qualification traps? Free check o
+ f this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/831549-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832904-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Servisní podpora a rozvoj FAMA+
+DESCRIPTION:Buyer: Vojenské lesy a statky ČR\, s.p.. Estimated value: 
+ 8\,000\,000 CZK. Offer deadline: 2027-01-07. Notice: https://ted.europa.
+ eu/en/notice/-/detail/832904-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/832904-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:840147-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Servisní a technická podpora Datové sítě ČP
+DESCRIPTION:Buyer: Česká pošta\, s.p.. Estimated value: 36\,000\,000 
+ CZK. Offer deadline: 2027-01-07. Notice: https://ted.europa.eu/en/notice
+ /-/detail/840147-2026 . Worried about qualification traps? Free check of
+  this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/840147-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:820293-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: VZ0262332: Monitorovací soustava
+DESCRIPTION:Buyer: Oblastní nemocnice Příbram\, a.s.. Estimated value
+ : 0 CZK. Offer deadline: 2027-01-08. Notice: https://ted.europa.eu/en/no
+ tice/-/detail/820293-2026 . Worried about qualification traps? Free chec
+ k of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/820293-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832185-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Zajištění služeb GSLB (VOLBY 8)
+DESCRIPTION:Buyer: Český statistický úřad. Estimated value: 6\,000\
+ ,000 CZK. Offer deadline: 2027-01-08. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/832185-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/832185-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:843967-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Dodávka modulu dokumentového vyhledávání pro Virt
+ uálního AI asistenta platformy Altworx
+DESCRIPTION:Buyer: ALTWORX s.r.o.. Estimated value: 6\,870\,000 CZK. Off
+ er deadline: 2027-01-08. Notice: https://ted.europa.eu/en/notice/-/detai
+ l/843967-2026 . Worried about qualification traps? Free check of this te
+ nder: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/843967-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:843640-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Disková pole a platforma ochrany dat pro zajištění
+  provozu systémů 2026
+DESCRIPTION:Buyer: Krajská zdravotní\, a.s.. Estimated value: 1 CZK. O
+ ffer deadline: 2027-01-11. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/843640-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/843640-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:845995-2026@byzform.com
+DTSTAMP:20261204T130240Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Zlepšení kvality a dostupnosti vzdělávání – Z
+ Š a MŠ Švábenice – AV technika a konektivita
+DESCRIPTION:Buyer: Městys Švábenice. Estimated value: n/a. Offer dead
+ line: 2027-01-12. Notice: https://ted.europa.eu/en/notice/-/detail/84599
+ 5-2026 . Worried about qualification traps? Free check of this tender: h
+ ttps://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/845995-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
