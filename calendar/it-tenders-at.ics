@@ -1,0 +1,343 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ByzForm//IT tender deadlines AT//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ByzForm IT tender deadlines Austria
+X-WR-CALDESC:Offer deadlines of open IT tenders (EU TED) - byzform.com
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:768035-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Development of the Energy Community Secretariat Data T
+ oolbox
+DESCRIPTION:Buyer: Energy Community. Estimated value: 130\,000 EUR. Offe
+ r deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail
+ /768035-2026 . Worried about qualification traps? Free check of this ten
+ der: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/768035-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:819114-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Development\, Implementation\, Maintenance and Operati
+ on of financial IT Systems
+DESCRIPTION:Buyer: European Commission\, DG BUDG - Budget. Estimated val
+ ue: 270\,000\,000 EUR. Offer deadline: 2026-12-07. Notice: https://ted.e
+ uropa.eu/en/notice/-/detail/819114-2026 . Worried about qualification tr
+ aps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/819114-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832815-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: CRM-Softwarelösungen des Herstellers Salesforce
+DESCRIPTION:Buyer: Auftraggeber sind die Republik Österreich (Bund)\, d
+ ie Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber gemäß der d
+ en Ausschreibungsunterlagen beiliegenden Kundenliste\, im Vergabeverfahr
+ en alle vertreten durch die Bundesbeschaffung GmbH.. Estimated value: 15
+ \,000\,000 EUR. Offer deadline: 2026-12-07. Notice: https://ted.europa.e
+ u/en/notice/-/detail/832815-2026 . Worried about qualification traps? Fr
+ ee check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/832815-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:832863-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: Development of the Energy Community Secretariat Data T
+ oolbox
+DESCRIPTION:Buyer: Energy Community. Estimated value: 130\,000 EUR. Offe
+ r deadline: 2026-12-07. Notice: https://ted.europa.eu/en/notice/-/detail
+ /832863-2026 . Worried about qualification traps? Free check of this ten
+ der: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/832863-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:837338-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Deadline: CRM-Softwarelösungen des Herstellers Salesforce
+DESCRIPTION:Buyer: Auftraggeber sind die Republik Österreich (Bund)\, d
+ ie Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber gemäß der d
+ en Ausschreibungsunterlagen beiliegenden Kundenliste\, im Vergabeverfahr
+ en alle vertreten durch die Bundesbeschaffung GmbH.. Estimated value: 15
+ \,000\,000 EUR. Offer deadline: 2026-12-07. Notice: https://ted.europa.e
+ u/en/notice/-/detail/837338-2026 . Worried about qualification traps? Fr
+ ee check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/837338-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:774996-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: AUS26X001 - Digitale Patient*innen- und Kapazitätsste
+ uerung
+DESCRIPTION:Buyer: Magistrat der Stadt Wien - Magistratsabteilung 01. Es
+ timated value: n/a. Offer deadline: 2026-12-09. Notice: https://ted.euro
+ pa.eu/en/notice/-/detail/774996-2026 . Worried about qualification traps
+ ? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/774996-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:776577-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/776577-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/776577-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:799049-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/799049-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/799049-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:817103-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/817103-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/817103-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:821473-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/821473-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/821473-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:829538-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/829538-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/829538-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:836223-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/836223-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/836223-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:845162-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: ADL2027 - Analytics Dienstleistungen ab 2027
+DESCRIPTION:Buyer: Autobahnen- und Schnellstraßen-Finanzierungs-Aktieng
+ esellschaft. Estimated value: n/a. Offer deadline: 2026-12-09. Notice: h
+ ttps://ted.europa.eu/en/notice/-/detail/845162-2026 . Worried about qual
+ ification traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/845162-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773893-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Tungsten TotalAgility
+DESCRIPTION:Buyer: Land Oberösterreich. Estimated value: n/a. Offer dea
+ dline: 2026-12-10. Notice: https://ted.europa.eu/en/notice/-/detail/7738
+ 93-2026 . Worried about qualification traps? Free check of this tender: 
+ https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/773893-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:835841-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: VKS26 - Raumlizenzen mit Wartungs- und Entwicklungslei
+ stung
+DESCRIPTION:Buyer: REPUBLIK ÖSTERREICH (Bund) vertreten durch die Bunde
+ sministerin für Landesverteidigung. Estimated value: n/a. Offer deadlin
+ e: 2026-12-10. Notice: https://ted.europa.eu/en/notice/-/detail/835841-2
+ 026 . Worried about qualification traps? Free check of this tender: http
+ s://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/835841-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:765114-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: DWH-Dienstleistungen 2026
+DESCRIPTION:Buyer: IT-Services der Sozialversicherung GmbH. Estimated va
+ lue: n/a. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/765114-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/765114-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:836778-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Development\, Implementation\, Maintenance and Operati
+ on of financial IT Systems
+DESCRIPTION:Buyer: European Commission\, DG BUDG - Budget. Estimated val
+ ue: 270\,000\,000 EUR. Offer deadline: 2026-12-11. Notice: https://ted.e
+ uropa.eu/en/notice/-/detail/836778-2026 . Worried about qualification tr
+ aps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/836778-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:732549-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: OSINT Tool
+DESCRIPTION:Buyer: Auftraggeber ist die Republik Österreich (Bund)\, ve
+ rtreten durch den Bundesminister für Inneres.. Estimated value: 6\,284\
+ ,000 EUR. Offer deadline: 2026-12-15. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/732549-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/732549-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:790718-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Unterstützungsleistungen First Level Support\, Monito
+ ring und IT-Support Manager
+DESCRIPTION:Buyer: Oesterreichische Nationalbank. Estimated value: 10\,5
+ 20\,750 EUR. Offer deadline: 2026-12-15. Notice: https://ted.europa.eu/e
+ n/notice/-/detail/790718-2026 . Worried about qualification traps? Free 
+ check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/790718-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:811355-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Stadtgemeinde Salzburg: Beschaffung Microsoft 365 Lize
+ nzen
+DESCRIPTION:Buyer: Stadt Salzburg. Estimated value: n/a. Offer deadline:
+  2026-12-17. Notice: https://ted.europa.eu/en/notice/-/detail/811355-202
+ 6 . Worried about qualification traps? Free check of this tender: https:
+ //byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/811355-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:846721-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: AUS26X001 - Digitale Patient*innen- und Kapazitätsste
+ uerung
+DESCRIPTION:Buyer: Magistrat der Stadt Wien - Magistratsabteilung 01. Es
+ timated value: n/a. Offer deadline: 2026-12-21. Notice: https://ted.euro
+ pa.eu/en/notice/-/detail/846721-2026 . Worried about qualification traps
+ ? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/846721-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:812291-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Deadline: Lizenz-Subscription „GPOAdmin Tool"
+DESCRIPTION:Buyer: Landeskrankenanstalten-Betriebsgesellschaft - KABEG. 
+ Estimated value: n/a. Offer deadline: 2026-12-22. Notice: https://ted.eu
+ ropa.eu/en/notice/-/detail/812291-2026 . Worried about qualification tra
+ ps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/812291-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:843830-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Security Software 2027 - 3
+DESCRIPTION:Buyer: Auftraggeber sind die Republik Österreich (Bund)\, d
+ ie Bundesbeschaffung GmbH sowie alle weiteren Auftraggeber\, gemäß der
+  den Ausschreibungsunterlagen beiliegenden Kundenliste\, im Vergabeverfa
+ hren alle vertreten durch die Bundesbeschaffung GmbH.. Estimated value: 
+ 3\,000\,000 EUR. Offer deadline: 2027-01-11. Notice: https://ted.europa.
+ eu/en/notice/-/detail/843830-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/843830-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:830082-2026@byzform.com
+DTSTAMP:20261204T130250Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Deadline: Provision of Maintenance Services\, Technical Developm
+ ent and Outreach Activities for the Enhancer Business Pl
+DESCRIPTION:Buyer: International Centre for Migration Policy Development
+  (ICMPD). Estimated value: 0 GBP. Offer deadline: 2027-01-22. Notice: ht
+ tps://ted.europa.eu/en/notice/-/detail/830082-2026 . Worried about quali
+ fication traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/830082-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
