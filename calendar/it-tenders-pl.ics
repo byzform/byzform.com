@@ -8,499 +8,8 @@ X-WR-CALDESC:Offer deadlines of open IT tenders (EU TED) - byzform.com
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:754069-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Pełnienie funkcji doradcy ds. technicznych nad realiz
- acją projektu nr FELD.01.04-IP.02-0004/25 pn. „Rozwój e-u
-DESCRIPTION:Buyer: Powiat Tomaszowski. Estimated value: 117\,000 PLN. Of
- fer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/deta
- il/754069-2026 . Worried about qualification traps? Free check of this t
- ender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/754069-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:754321-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Obsługa techniczna nieruchomości Centrum Nauki Koper
- nik oraz Pracowni Przewrotu Kopernikańskiego wraz z obiekt
-DESCRIPTION:Buyer: Centrum Nauki Kopernik. Estimated value: 0 PLN. Offer
-  deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/
- 754321-2026 . Worried about qualification traps? Free check of this tend
- er: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/754321-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:760234-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Dostawa i wdrożenie systemu zarządzania danymi klini
- cznymi klasy CIS dla Oddziału Anestezjologii i Intensywnej
-DESCRIPTION:Buyer: Samodzielny Publiczny Zakład Opieki Zdrowotnej w Ł
- ęcznej. Estimated value: n/a. Offer deadline: 2026-12-04. Notice: https
- ://ted.europa.eu/en/notice/-/detail/760234-2026 . Worried about qualific
- ation traps? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/760234-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:760621-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Analiza działek ewidencyjnych dróg wojewódzkich i p
- owiatowych oraz ich aktualizacja w bazach PZGiK – Woj. Zach
-DESCRIPTION:Buyer: Województwo Zachodniopomorskie - Urząd Marszałkows
- ki Województwa Zachodniopomorskiego w Szczecinie. Estimated value: n/a.
-  Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/d
- etail/760621-2026 . Worried about qualification traps? Free check of thi
- s tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/760621-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:761657-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup routerów centralnych dla sieci WAN
-DESCRIPTION:Buyer: Zakład Informatyki Lasów Państwowych im. Stanisła
- wa Kostki Wisińskiego. Estimated value: n/a. Offer deadline: 2026-12-04
- . Notice: https://ted.europa.eu/en/notice/-/detail/761657-2026 . Worried
-  about qualification traps? Free check of this tender: https://byzform.c
- om/
-URL:https://ted.europa.eu/en/notice/-/detail/761657-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:761714-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup usługi wsparcia dla macierzy blokowo-plikowych 
- i obiektowych oraz serwerów na okres 36 miesięcy
-DESCRIPTION:Buyer: Agencja Restrukturyzacji i Modernizacji Rolnictwa. Es
- timated value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.euro
- pa.eu/en/notice/-/detail/761714-2026 . Worried about qualification traps
- ? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/761714-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:764992-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Przedłużenie subskrypcji systemu zabezpieczającego 
- bazy danych na 12 miesięcy
-DESCRIPTION:Buyer: Województwo Lubelskie - Lubelskie Centrum Innowacji 
- i Technologii. Estimated value: n/a. Offer deadline: 2026-12-04. Notice:
-  https://ted.europa.eu/en/notice/-/detail/764992-2026 . Worried about qu
- alification traps? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/764992-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:765148-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Dostawę sprzętu komputerowego na potrzeby Gdańskich
-  Nieruchomości.
-DESCRIPTION:Buyer: Gdańskie Nieruchomości. Estimated value: n/a. Offer
-  deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/
- 765148-2026 . Worried about qualification traps? Free check of this tend
- er: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/765148-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:765280-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup i dostawa sprzętu komputerowego
-DESCRIPTION:Buyer: Powiat Żyrardowski. Estimated value: n/a. Offer dead
- line: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/76528
- 0-2026 . Worried about qualification traps? Free check of this tender: h
- ttps://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/765280-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:766890-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Świadczenie usług opieki serwisowej oraz dostępu do
-  nowych wersji programów komputerowych umożliwiających bież
-DESCRIPTION:Buyer: Wojewódzki Szpital Zespolony im. dr. Romana Ostrzyck
- iego w Koninie. Estimated value: n/a. Offer deadline: 2026-12-04. Notice
- : https://ted.europa.eu/en/notice/-/detail/766890-2026 . Worried about q
- ualification traps? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/766890-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:770846-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
-  oraz modernizacji systemu Delfin II
-DESCRIPTION:Buyer: KOMENDA GŁÓWNA OCHOTNICZYCH HUFCÓW PRACY. Estimate
- d value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/
- en/notice/-/detail/770846-2026 . Worried about qualification traps? Free
-  check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/770846-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:778435-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
-  oraz modernizacji systemu Delfin II
-DESCRIPTION:Buyer: KOMENDA GŁÓWNA OCHOTNICZYCH HUFCÓW PRACY. Estimate
- d value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/
- en/notice/-/detail/778435-2026 . Worried about qualification traps? Free
-  check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/778435-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:779400-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Obsługa techniczna nieruchomości Centrum Nauki Koper
- nik oraz Pracowni Przewrotu Kopernikańskiego wraz z obiekt
-DESCRIPTION:Buyer: Centrum Nauki Kopernik. Estimated value: 0 PLN. Offer
-  deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/
- 779400-2026 . Worried about qualification traps? Free check of this tend
- er: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/779400-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:798935-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Utrzymanie i rozwój dla obsługi strony www Państwow
- ej Inspekcji Pracy.
-DESCRIPTION:Buyer: Państwowa Inspekcja Pracy Główny Inspektorat Pracy
- . Estimated value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.
- europa.eu/en/notice/-/detail/798935-2026 . Worried about qualification t
- raps? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/798935-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:801234-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup usługi opieki serwisowej dla oprogramowania SAP
-  wspierającego funkcjonowanie Systemu Wspomagania Ekonomi
-DESCRIPTION:Buyer: Zakład Ubezpieczeń Społecznych. Estimated value: n
- /a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/
- -/detail/801234-2026 . Worried about qualification traps? Free check of 
- this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/801234-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:803863-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Utrzymanie i wsparcie techniczne Zintegrowanego System
- u Informatycznego Wspomagającego Zarządzanie Zasobami (Z
-DESCRIPTION:Buyer: Kancelaria Prezesa Rady Ministrów. Estimated value: 
- n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice
- /-/detail/803863-2026 . Worried about qualification traps? Free check of
-  this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/803863-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:804101-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Rozbudowa i aktualizacja środowiska Cisco CUCM i UCCX
-  wraz z zapewnieniem wsparcia.
-DESCRIPTION:Buyer: Agencja Restrukturyzacji i Modernizacji Rolnictwa. Es
- timated value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.euro
- pa.eu/en/notice/-/detail/804101-2026 . Worried about qualification traps
- ? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/804101-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:806280-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: ​Zakup licencji Athlassian (JIRA/Confluence)
-DESCRIPTION:Buyer: Polskie Sieci Elektroenergetyczne S.A.. Estimated val
- ue: n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/no
- tice/-/detail/806280-2026 . Worried about qualification traps? Free chec
- k of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/806280-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:806374-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup usługi serwisu pogwarancyjnego sprzętu CPD ora
- z ZCPD
-DESCRIPTION:Buyer: KOMENDA GŁÓWNA POLICJI. Estimated value: n/a. Offer
-  deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/
- 806374-2026 . Worried about qualification traps? Free check of this tend
- er: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/806374-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:806422-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup tabletów\, akcesoriów\, aplikacji MDM wraz z i
- nstalacja w pojazdach MPK – Łódź Spółka z o.o.
-DESCRIPTION:Buyer: Miejskie Przedsiębiorstwo Komunikacyjne – Łódź 
- Spółka z ograniczoną odpowiedzialnością. Estimated value: n/a. Offe
- r deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail
- /806422-2026 . Worried about qualification traps? Free check of this ten
- der: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/806422-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:806903-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Przedłużenie subskrypcji „Data Center” produktó
- w Atlassian oraz zakup licencji dodatkowego oprogramowania dla 
-DESCRIPTION:Buyer: Centrum e-Zdrowia. Estimated value: n/a. Offer deadli
- ne: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/806903-
- 2026 . Worried about qualification traps? Free check of this tender: htt
- ps://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/806903-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:809056-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup usługi ATiK dla oprogramowania IBM dla HD BI (H
- urtownia Danych wraz z Business Intelligence) na okres 24
-DESCRIPTION:Buyer: Agencja Restrukturyzacji i Modernizacji Rolnictwa. Es
- timated value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.euro
- pa.eu/en/notice/-/detail/809056-2026 . Worried about qualification traps
- ? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/809056-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:813352-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zakup i dostawa sprzętu komputerowego\, oprogramowani
- a i licencji do obsługi Urzędu Miasta z podziałem na 4 za
-DESCRIPTION:Buyer: Miasto Włocławek. Estimated value: n/a. Offer deadl
- ine: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/813352
- -2026 . Worried about qualification traps? Free check of this tender: ht
- tps://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/813352-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:813831-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Uruchomienie i wdrożenie w infrastrukturze Zamawiają
- cego Platformy umożliwiającej tworzenie Stron Internetowyc
-DESCRIPTION:Buyer: Gmina Lublin. Estimated value: n/a. Offer deadline: 2
- 026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/813831-2026 
- . Worried about qualification traps? Free check of this tender: https://
- byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/813831-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:815649-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: „E – Zdrowie – modernizacja infrastruktury IT w 
- Olmedica sp. z o.o.”
-DESCRIPTION:Buyer: Olmedica w Olecku sp. z o.o.. Estimated value: n/a. O
- ffer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/det
- ail/815649-2026 . Worried about qualification traps? Free check of this 
- tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/815649-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:817563-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Dostawa sprzętu informatycznego i akcesoriów kompute
- rowych
-DESCRIPTION:Buyer: Instytut Matki i Dziecka. Estimated value: n/a. Offer
-  deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/
- 817563-2026 . Worried about qualification traps? Free check of this tend
- er: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/817563-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:819053-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Kompleksowa usługa wdrożenia Uniwersyteckiego System
- u Obsługi Studiów (USOS) wraz z aplikacjami stowarzyszonym
-DESCRIPTION:Buyer: Akademia Wychowania Fizycznego i Sportu im. Jędrzeja
-  Śniadeckiego w Gdańsku. Estimated value: n/a. Offer deadline: 2026-12
- -04. Notice: https://ted.europa.eu/en/notice/-/detail/819053-2026 . Worr
- ied about qualification traps? Free check of this tender: https://byzfor
- m.com/
-URL:https://ted.europa.eu/en/notice/-/detail/819053-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:819680-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: System informacji prawnej
-DESCRIPTION:Buyer: Urząd Komisji Nadzoru Finansowego. Estimated value: 
- n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice
- /-/detail/819680-2026 . Worried about qualification traps? Free check of
-  this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/819680-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:821381-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Zaprojektowanie\, wykonanie i wdrożenie Portalu Open 
- Data dla Urzędu Miejskiego w Bielsku-Białej w ramach proj
-DESCRIPTION:Buyer: Miasto Bielsko-Biała Urząd Miejski w Bielsku-Białe
- j. Estimated value: 419\,107 PLN. Offer deadline: 2026-12-04. Notice: ht
- tps://ted.europa.eu/en/notice/-/detail/821381-2026 . Worried about quali
- fication traps? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/821381-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:822006-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Rozbudowa systemu planowania leczenia Eclipse o 11 szt
- . specjalistycznych serwerów wraz z oprogramowaniem syst
-DESCRIPTION:Buyer: Narodowy Instytut Onkologii im. Marii Skłodowskiej-C
- urie - Państwowy Instytut Badawczy. Estimated value: n/a. Offer deadlin
- e: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/822006-2
- 026 . Worried about qualification traps? Free check of this tender: http
- s://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/822006-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:827586-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Dostawa stacji roboczych i monitorów dla systemu ATM 
- Pandora
-DESCRIPTION:Buyer: Polska Agencja Żeglugi Powietrznej. Estimated value:
-  n/a. Offer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notic
- e/-/detail/827586-2026 . Worried about qualification traps? Free check o
- f this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/827586-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:827998-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Świadczenie usługi przeniesienia oraz hostingu środ
- owiska systemu TransTacho.
-DESCRIPTION:Buyer: Główny Urząd Miar. Estimated value: n/a. Offer dea
- dline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/detail/8279
- 98-2026 . Worried about qualification traps? Free check of this tender: 
- https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/827998-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:828997-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Rozbudowa infrastruktury urządzeń klasy load balance
- r wraz ze świadczeniem usług serwisowych
-DESCRIPTION:Buyer: Bank Gospodarstwa Krajowego. Estimated value: n/a. Of
- fer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/deta
- il/828997-2026 . Worried about qualification traps? Free check of this t
- ender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/828997-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:831241-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Dostawa\, wdrożenie i konfiguracja infrastruktury fir
- ewall typu Next Generation Firewall wraz ze świadczeniem 
-DESCRIPTION:Buyer: Bank Gospodarstwa Krajowego. Estimated value: n/a. Of
- fer deadline: 2026-12-04. Notice: https://ted.europa.eu/en/notice/-/deta
- il/831241-2026 . Worried about qualification traps? Free check of this t
- ender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/831241-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:832352-2026@byzform.com
-DTSTAMP:20261204T130249Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Deadline: Wsparcie w zakresie cyberbezpieczeństwa oraz świadcz
- enie usług Security Operations Center (SOC)
-DESCRIPTION:Buyer: Agencja Oceny Technologii Medycznych i Taryfikacji. E
- stimated value: n/a. Offer deadline: 2026-12-04. Notice: https://ted.eur
- opa.eu/en/notice/-/detail/832352-2026 . Worried about qualification trap
- s? Free check of this tender: https://byzform.com/
-URL:https://ted.europa.eu/en/notice/-/detail/832352-2026
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:742684-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: „Dostawa i wdrożenie Systemu Zarządzania Pracą w 
@@ -514,7 +23,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:758857-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zakup\, dostawa i wdrożenie infrastruktury serwerowej
@@ -528,7 +37,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:759875-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Budowa innowacyjnego i kompleksowego systemu elektroni
@@ -542,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:763910-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Transformacja cyfrowa w Gminie Bieruń – modernizacj
@@ -556,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:769188-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zintegrowany system bezpieczeństwa infrastruktury IT
@@ -569,7 +78,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:769607-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Świadczenie usługi asysty technicznej dla oprogramow
@@ -583,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:769837-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zakup oprogramowania (etap I)
@@ -596,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:775048-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: „Cyfryzacja powiatu bieruńsko-lędzińskiego oraz p
@@ -610,7 +119,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:775192-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zakup oprogramowania systemu planowania radioterapii d
@@ -625,7 +134,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776995-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa serwerów z akceleratorami graficznymi dla pot
@@ -639,7 +148,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:777126-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa i wdrożenie nowoczesnego systemu informatyczn
@@ -653,7 +162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:777517-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Usługa wsparcia technicznego dla posiadanych przez Za
@@ -667,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:777986-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: ZP 59/26 Zakup i wdrożenie systemu informatycznego SE
@@ -681,7 +190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:778877-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
@@ -695,7 +204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:780921-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Usługa asysty technicznej (ATIK) dla produktów Oracl
@@ -709,7 +218,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:790035-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Rozszerzenie licencji systemu GlobTree
@@ -723,7 +232,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:790792-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa i zakup różnego sprzętu w ramach realizacji
@@ -737,7 +246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:803370-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Modernizacja istniejącego systemu priorytetów dla po
@@ -751,7 +260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:803785-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa wyposażenia do pracowni w sprzęt komputerowy
@@ -765,7 +274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:804596-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Podniesienie poziomu cyberbezpieczeństwa w ramach pro
@@ -779,7 +288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:812152-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Rozbudowa posiadanego systemu bezpieczeństwa wraz z u
@@ -793,7 +302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814539-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa sprzętu komputerowego i oprogramowania dla Gm
@@ -807,7 +316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815200-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: „Dostawa i wdrożenie infrastruktury serwerowo-macie
@@ -821,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819309-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Utrzymanie oraz Modyfikacje Systemu RECourt (RC)\, REC
@@ -835,7 +344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821906-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa i wdrożenie trzech aplikacji VR uatrakcyjniaj
@@ -849,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825899-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Ochrona przed zagrożeniami z sieci Internet klasy Web
@@ -863,7 +372,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:826234-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Świadczenie usług rozwoju i utrzymania Platformy Obs
@@ -877,7 +386,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:826598-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Digitalizacja sieci ciepłowniczej należącej do Prze
@@ -891,7 +400,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827192-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Cykliczna usługa konfiguracji bazy cyfrowej Repozytor
@@ -905,7 +414,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:828051-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zakup praw do korzystania z usługi Oracle Paas & IaaS
@@ -919,7 +428,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:828278-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: System Elektronicznego Obiegu Dokumentów – dostawa\
@@ -934,7 +443,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831053-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: „Cyfryzacja powiatu bieruńsko-lędzińskiego oraz p
@@ -948,7 +457,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831790-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: "Cyfryzacja powiatu bieruńsko-lędzińskiego oraz pod
@@ -962,7 +471,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832895-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Usługa asysty technicznej witryny funduszeue.slaskie.
@@ -976,7 +485,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:834168-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Dostawa rozwiązania Threat Intelligence Platform (TIP)
@@ -989,7 +498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835093-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Wspieranie wydajnego gospodarowania wodą w Gminie Dob
@@ -1003,7 +512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835456-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Zakup\, dostawa i wdrożenie infrastruktury serwerowej
@@ -1017,7 +526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842273-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Deadline: Usługa eksploatacji i rozwoju Systemu Dozoru Elektron
@@ -1031,7 +540,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:767583-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Zakup infrastruktury serwerowej\, wraz z jej instalacj
@@ -1046,7 +555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:773964-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: „Dostawa 3 sztuk serwerów wraz z instalacją i konf
@@ -1060,7 +569,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:774549-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: DOSTAWA KOMPLEKSOWEGO ROZWIĄZANIA INFORMATYCZNEGO DO 
@@ -1074,7 +583,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776678-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, urządzeń wielofunkc
@@ -1088,7 +597,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776728-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Świadczenie usługi wsparcia technicznego dla licencj
@@ -1102,7 +611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776909-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, urządzeń drukujący
@@ -1116,7 +625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:778511-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: „Dostawa systemu kopii zapasowej oraz jego integracj
@@ -1130,7 +639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:779469-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Zakup oprogramowania systemowego wraz z półkami dysk
@@ -1144,7 +653,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:789347-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Zakup oprogramowania systemowego wraz z półkami dysk
@@ -1158,7 +667,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:808350-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Deamonifikacja w ciągu bocznym ścieków odcieków z 
@@ -1172,7 +681,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:810750-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa oraz wdrożenie wysokodostępnej bramki wirtua
@@ -1186,7 +695,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:815954-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Utworzenie w ramach Ambulatoryjnej Opieki Specjalistyc
@@ -1201,7 +710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819284-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa oraz wdrożenie wysokodostępnej bramki wirtua
@@ -1215,7 +724,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822953-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: PN-87/26- Wdrożenie systemu e-usług poziomu dojrzalo
@@ -1230,7 +739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825524-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa asortymentu do dializy otrzewnowej
@@ -1244,7 +753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830786-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa oprogramowania biurowego na potrzeby Gdańskic
@@ -1258,7 +767,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832977-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Zapewnienie usług serwisowych i aktualizacji oprogram
@@ -1272,7 +781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836872-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Uruchomienie i wdrożenie w infrastrukturze Zamawiają
@@ -1286,7 +795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836989-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Zakup macierzy dyskowej oraz przełączników sieciowy
@@ -1300,7 +809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:839792-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Dostawa\, wdrożenie i konfiguracja infrastruktury fir
@@ -1314,7 +823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841669-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Deadline: Rozbudowa infrastruktury urządzeń klasy load balance
@@ -1328,7 +837,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:767319-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Dostawa alternatywnego oprogramowania do tworzenia kop
@@ -1342,7 +851,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:771688-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Robotyka\, automatyka\, PLC\, pneumatyka\, elektrotech
@@ -1356,7 +865,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:798268-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Wybór dostawcy usługi Security Operations Center (SO
@@ -1370,7 +879,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:801010-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
@@ -1384,7 +893,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820924-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Weryfikacja i zapewnienie kompletności produkcyjnej b
@@ -1398,7 +907,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829186-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Dostawa i wdrożenie systemu informatycznego Centrum M
@@ -1412,7 +921,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835135-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Świadczenie usług rozwoju i utrzymania Platformy Obs
@@ -1426,7 +935,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:838683-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Analiza działek ewidencyjnych dróg wojewódzkich i p
@@ -1441,7 +950,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841023-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Rozbudowa posiadanego systemu bezpieczeństwa wraz z u
@@ -1455,7 +964,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846200-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Deadline: Usługa eksploatacji i rozwoju Systemu Dozoru Elektron
@@ -1468,8 +977,50 @@ URL:https://ted.europa.eu/en/notice/-/detail/846200-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:847673-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Uruchomienie i wdrożenie w infrastrukturze Zamawiają
+ cego Platformy umożliwiającej tworzenie Stron Internetowyc
+DESCRIPTION:Buyer: Gmina Lublin. Estimated value: n/a. Offer deadline: 2
+ 026-12-09. Notice: https://ted.europa.eu/en/notice/-/detail/847673-2026 
+ . Worried about qualification traps? Free check of this tender: https://
+ byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/847673-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:849403-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Dostawa stacji roboczych i monitorów dla systemu ATM 
+ Pandora
+DESCRIPTION:Buyer: Polska Agencja Żeglugi Powietrznej. Estimated value:
+  n/a. Offer deadline: 2026-12-09. Notice: https://ted.europa.eu/en/notic
+ e/-/detail/849403-2026 . Worried about qualification traps? Free check o
+ f this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/849403-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:849509-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Dostawa i zakup różnego sprzętu w ramach realizacji
+  projektu „Fachowcy w swojej branży II”
+DESCRIPTION:Buyer: Powiat Brzeski - Starostwo Powiatowe w Brzesku. Estim
+ ated value: n/a. Offer deadline: 2026-12-09. Notice: https://ted.europa.
+ eu/en/notice/-/detail/849509-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/849509-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:764981-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa sprzętu oraz licencji w ramach projektu „Po
@@ -1483,7 +1034,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:772860-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa urządzeń\, aparatury medycznej oraz wyposaż
@@ -1497,7 +1048,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:772967-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa wyposażenia komputerowego i sieciowego do Zes
@@ -1511,7 +1062,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776636-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Utrzymanie i rozwój Systemu Hurtowni Danych\, Busines
@@ -1525,7 +1076,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:778210-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa Zintegrowanego Systemu Obsługi Pacjenta wraz 
@@ -1540,7 +1091,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:780827-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa subskrypcji oprogramowania do ochrony poczty e
@@ -1555,7 +1106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:781989-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawy komputerów przenośnych\, oprogramowania biur
@@ -1569,7 +1120,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:782251-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa serwera do testów bezpieczeństwa
@@ -1582,7 +1133,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:784617-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa licencji bezpieczeństwa dla Sądu Apelacyjneg
@@ -1596,7 +1147,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:786388-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa kompletu niezbędnych subskrypcji posiadanego 
@@ -1610,7 +1161,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:804528-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zakup usługi eksperckiego wsparcia technicznego i mer
@@ -1624,7 +1175,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817907-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa kompletu niezbędnych subskrypcji posiadanego 
@@ -1638,7 +1189,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819245-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zakup licencji czasowych RHEL wraz z serwisem oprogram
@@ -1652,7 +1203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822459-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa i wykonanie Studia nagrań\, Studia montażowe
@@ -1666,7 +1217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824868-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zakup usług subskrypcji oraz serwisu pogwarancyjnego 
@@ -1680,7 +1231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825033-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zapewnienie zasobów chmury publicznej dla ciągłośc
@@ -1694,7 +1245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827548-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa wyposażenia do pracowni w sprzęt komputerowy
@@ -1708,7 +1259,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827863-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa oraz wdrożenie Systemu do Elektronicznego Obi
@@ -1723,7 +1274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:828680-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa i wykonanie Studia nagrań\, Studia montażowe
@@ -1737,7 +1288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829053-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Objęcie wsparciem technicznym szpitalnego oprogramowa
@@ -1751,7 +1302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829118-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zakup infrastruktury serwerowej na potrzeby PSE S.A.
@@ -1764,7 +1315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829194-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa oraz wdrożenie wysokodostępnej bramki wirtua
@@ -1778,7 +1329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832662-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: ​Zakup licencji Athlassian (JIRA/Confluence)
@@ -1791,7 +1342,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833315-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Rozbudowa posiadanego systemu ITS w poprzez instalacj
@@ -1805,7 +1356,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833977-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: ZP 59/26 Zakup i wdrożenie systemu informatycznego SE
@@ -1819,7 +1370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835362-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Dostawa subskrypcji wraz z zapewnieniem usług wsparci
@@ -1833,7 +1384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844498-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Zakup praw do korzystania z usługi Oracle Paas & IaaS
@@ -1847,7 +1398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846663-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Deadline: Przedłużenie subskrypcji systemu zabezpieczającego 
@@ -1860,8 +1411,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/846663-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:847370-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Dostawa licencji bezpieczeństwa dla Sądu Apelacyjneg
+ o Szczecinie
+DESCRIPTION:Buyer: Sąd Apelacyjny w Szczecinie. Estimated value: n/a. O
+ ffer deadline: 2026-12-10. Notice: https://ted.europa.eu/en/notice/-/det
+ ail/847370-2026 . Worried about qualification traps? Free check of this 
+ tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/847370-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:715609-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup nowych zeroemisyjnych\, elektrycznych autobusów
@@ -1875,7 +1440,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:770277-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup licencji\, wdrożenie i uruchomienie e-usług wr
@@ -1889,7 +1454,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:773601-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Wytworzenie i udostępnienie e-usług publicznych oraz
@@ -1903,7 +1468,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:774592-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dzierżawa ciepłomierzy i wodomierzy
@@ -1916,7 +1481,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:778856-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Kontrakt W8/U „Pomoc techniczna – Prowadzenie dzia
@@ -1930,7 +1495,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:779841-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Utrzymanie i rozwój systemu informatycznego EBS przez
@@ -1944,7 +1509,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:784350-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Opieka serwisowa dla systemu Simple.ERP oraz dostęp d
@@ -1958,7 +1523,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:785234-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawa i wdrożenie infrastruktury serwerowej dla czt
@@ -1972,7 +1537,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:785562-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Świadczenie usług utrzymania\, serwisu oraz wsparcia
@@ -1986,7 +1551,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:786117-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Wdrożenie laboratoryjnego systemu informatycznego kla
@@ -2001,7 +1566,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:786878-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawę sprzętu komputerowego na potrzeby Gdańskich
@@ -2015,7 +1580,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788189-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Usługa asysty technicznej i konserwacji przy eksploat
@@ -2029,7 +1594,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788251-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Usługa utrzymania w stałej sprawności (ciągłej pr
@@ -2043,7 +1608,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:789179-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup licencji i aktualizacji dokumentacji nawigacyjne
@@ -2057,7 +1622,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791708-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Pełnienie funkcji Inżyniera Kontraktu nad realizacj
@@ -2071,7 +1636,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794479-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawa\, wdrożenie i integracja systemu CIS wraz z k
@@ -2085,7 +1650,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794954-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup i dostawa firewalli aplikacji webowych (WAF) wra
@@ -2099,7 +1664,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:808107-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Rozbudowa środowiska wirtualnego o kolejny węzeł\, 
@@ -2113,7 +1678,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:809610-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, urządzeń drukujący
@@ -2127,7 +1692,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:811186-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup usług opracowania i wdrożenia e-usług” real
@@ -2141,7 +1706,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:812191-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
@@ -2155,7 +1720,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820662-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup oprogramowania do zarządzania Zakładem Patomor
@@ -2169,7 +1734,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821582-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Świadczenie usługi III linii wsparcia i rozwoju Syst
@@ -2183,7 +1748,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822342-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Świadczenie usług operatora sieci rozległej WAN KSI
@@ -2197,7 +1762,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822343-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Obsługa techniczna nieruchomości Centrum Nauki Koper
@@ -2211,7 +1776,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:823194-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup usługi zestawienia i utrzymania łączy do siec
@@ -2225,7 +1790,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:823413-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawa pakietów subskrypcji oprogramowania w ramach 
@@ -2239,7 +1804,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830894-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Cyfryzacja usług komunalnych oraz sposobu obsługi kl
@@ -2254,7 +1819,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832639-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Usługa systemu IaaS w Data Center w modelu Dedicated 
@@ -2268,7 +1833,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832704-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zakup i wdrożenie Systemu do Elektronicznego Zarządz
@@ -2282,7 +1847,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836435-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Świadczenie usługi wsparcia technicznego dla licencj
@@ -2296,7 +1861,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841046-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Przedłużenie Gwarancji i Wsparcia Technicznego Produ
@@ -2310,7 +1875,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843148-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Dostawa kompletu niezbędnych subskrypcji posiadanego 
@@ -2324,7 +1889,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844510-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Deadline: Zintegrowany system bezpieczeństwa infrastruktury IT
@@ -2336,8 +1901,50 @@ URL:https://ted.europa.eu/en/notice/-/detail/844510-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:846954-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Dostawa oprogramowania biurowego na potrzeby Gdańskic
+ h Nieruchomości.
+DESCRIPTION:Buyer: Gdańskie Nieruchomości. Estimated value: n/a. Offer
+  deadline: 2026-12-11. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 846954-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/846954-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:848320-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Dostawa i wdrożenie systemu informatycznego Centrum M
+ edycyny Cyfrowej Silesia
+DESCRIPTION:Buyer: Śląski Uniwersytet Medyczny w Katowicach. Estimated
+  value: n/a. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu/e
+ n/notice/-/detail/848320-2026 . Worried about qualification traps? Free 
+ check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848320-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:848829-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
+  oraz modernizacji systemu Delfin II
+DESCRIPTION:Buyer: KOMENDA GŁÓWNA OCHOTNICZYCH HUFCÓW PRACY. Estimate
+ d value: n/a. Offer deadline: 2026-12-11. Notice: https://ted.europa.eu/
+ en/notice/-/detail/848829-2026 . Worried about qualification traps? Free
+  check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848829-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:775312-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Rozbudowa infrastruktury systemu PLUTON
@@ -2350,7 +1957,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:779472-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Rozbudowa infrastruktury systemu PLUTON
@@ -2363,7 +1970,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:781508-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa sprzętu komputerowego do prowadzenia szkoleń
@@ -2377,7 +1984,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:787447-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Sprzedaż i dostawa fabrycznie nowego\, nieużywanego 
@@ -2391,7 +1998,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:787778-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup 5 stacji obliczeniowych klasy AI
@@ -2405,7 +2012,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788502-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup subskrypcji licencji oprogramowania do systemu r
@@ -2419,7 +2026,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791524-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: zakup subskrypcji na kompleksową usługę w celu utrz
@@ -2433,7 +2040,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791698-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup usług rozszerzonego serwisu urządzeń sieciowy
@@ -2447,7 +2054,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:792299-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Usługi informacyjno-promocyjne projektu pn. Rozbudowa
@@ -2461,7 +2068,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:792682-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa licencji programów do automatycznego pobieran
@@ -2475,7 +2082,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793465-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Przedłużenie subskrypcji posiadanego oprogramowania 
@@ -2490,7 +2097,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794282-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: „Cyfryzacja powiatu bieruńsko-lędzińskiego oraz p
@@ -2504,7 +2111,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:795846-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Rozbudowa systemu PACS NetRAAD o stacje robocze\, lice
@@ -2519,7 +2126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:799087-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Przygotowanie i wdrożenie nowego Portalu „Jakość 
@@ -2533,7 +2140,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:799332-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup systemu ERP kadrowo-płacowo-ewidencyjnego
@@ -2546,7 +2153,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:800164-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: wybór podmiotu obsługującego realizację zakupu ora
@@ -2560,7 +2167,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816835-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup licencji i aktualizacji dokumentacji nawigacyjne
@@ -2574,7 +2181,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820563-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Budowa oraz wyposażenie układu do monitorowania i st
@@ -2589,7 +2196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825027-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Serwis oprogramowania
@@ -2603,7 +2210,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825940-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Serwis oprogramowania
@@ -2617,7 +2224,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:826402-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa i wdrożenie nowoczesnego systemu informatyczn
@@ -2631,7 +2238,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827233-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa tablic elektronicznych wraz z montażem i tran
@@ -2645,7 +2252,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829463-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa serwerów z akceleratorami graficznymi dla pot
@@ -2659,7 +2266,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833856-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa sprzętu komputerowego i oprogramowania dla Gm
@@ -2673,7 +2280,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:840796-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Zakup infrastruktury serwerowej na potrzeby PSE S.A.
@@ -2686,7 +2293,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841796-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Rozbudowa posiadanego systemu ITS w poprzez instalacj
@@ -2700,7 +2307,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842566-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Wykonanie modernizacji wystawy stałej Muzeum Historii
@@ -2714,7 +2321,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843648-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Utrzymanie oraz Modyfikacje Systemu RECourt (RC)\, REC
@@ -2728,7 +2335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845111-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa tablic elektronicznych wraz z montażem i tran
@@ -2742,7 +2349,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846068-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: System Elektronicznego Obiegu Dokumentów – dostawa\
@@ -2757,7 +2364,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846349-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Deadline: Dostawa urządzeń\, aparatury medycznej oraz wyposaż
@@ -2770,8 +2377,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/846349-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:847723-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Deadline: Świadczenie usług utrzymania\, wsparcia technicznego
+ \, modyfikacji oraz rozszerzenia systemu teleinformatyczne
+DESCRIPTION:Buyer: KOMENDA GŁÓWNA OCHOTNICZYCH HUFCÓW PRACY. Estimate
+ d value: n/a. Offer deadline: 2026-12-14. Notice: https://ted.europa.eu/
+ en/notice/-/detail/847723-2026 . Worried about qualification traps? Free
+  check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/847723-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:715186-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Zakup i wdrożenie systemu finansowo-księgowego
@@ -2784,7 +2405,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:776937-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: AD/ZP/86/2026 Przedmiotem postępowania jest sukcesywn
@@ -2798,7 +2419,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:779445-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: 42/PN/2026 system kontroli dostępu
@@ -2811,7 +2432,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:780586-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Wyposażenie Serwerowni (DC) i Punktów Dystrybucyjnyc
@@ -2825,7 +2446,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:782001-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgo
@@ -2840,7 +2461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:784608-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: zakup Licencji bezterminowych Oracle lub rozwiązanie 
@@ -2854,7 +2475,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788496-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Rozbudowa systemów ManageEngine wraz ze wsparciem tec
@@ -2868,7 +2489,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791715-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: ŚWIADCZENIE USŁUG TRANSMISJI DANYCH NA POTRZEBY GMIN
@@ -2882,7 +2503,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794150-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, biurowego\, siecioweg
@@ -2896,7 +2517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:797911-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Wykonanie robót budowlanych dla przedsięwzięcia pn.
@@ -2910,7 +2531,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:799913-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Dostawa\, wdrożenie i utrzymanie Zintegrowanego Syste
@@ -2924,7 +2545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816127-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Dostawa subskrypcji użytkowanego przez Zamawiającego
@@ -2938,7 +2559,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817402-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Transformacja cyfrowa w Gminie Bieruń – modernizacj
@@ -2952,7 +2573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819863-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Cyfrowe rozwiązania dla Gminy Kamienica Polska
@@ -2965,7 +2586,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:823628-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Sukcesywna dostawa licencji biurowych
@@ -2978,7 +2599,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829054-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Dostarczenie\, utrzymanie oraz wsparcie usług chmurow
@@ -2993,7 +2614,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831399-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Zakupienie subskrypcji na system bezpieczeństwa klasy
@@ -3007,7 +2628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835140-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Świadczenie usług opieki serwisowej oraz dostępu do
@@ -3021,7 +2642,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836559-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Deadline: Dostawa wyposażenia do pracowni w sprzęt komputerowy
@@ -3034,8 +2655,37 @@ URL:https://ted.europa.eu/en/notice/-/detail/836559-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:846903-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Utworzenie w ramach Ambulatoryjnej Opieki Specjalistyc
+ znej prowadzonej w Szpitalu Powiatowym w Gryfinie Sp. z 
+DESCRIPTION:Buyer: "SZPITAL POWIATOWY W GRYFINIE" SPÓŁKA Z OGRANICZON
+ Ą ODPOWIEDZIALNOŚCIĄ. Estimated value: n/a. Offer deadline: 2026-12-1
+ 5. Notice: https://ted.europa.eu/en/notice/-/detail/846903-2026 . Worrie
+ d about qualification traps? Free check of this tender: https://byzform.
+ com/
+URL:https://ted.europa.eu/en/notice/-/detail/846903-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:848669-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Zakup praw do korzystania z usługi Oracle Paas & IaaS
+  Universal Credit na potrzeby utrzymania systemów informa
+DESCRIPTION:Buyer: Ministerstwo Funduszy i Polityki Regionalnej. Estimat
+ ed value: n/a. Offer deadline: 2026-12-15. Notice: https://ted.europa.eu
+ /en/notice/-/detail/848669-2026 . Worried about qualification traps? Fre
+ e check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848669-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:767422-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Rozbudowa systemu szpitalnego (HIS) Katowickiego Centr
@@ -3049,7 +2699,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:787445-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Dostawa sprzętu komputerowego wraz z oprogramowaniem
@@ -3062,7 +2712,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:787805-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: 56 Wdrożenie Systemu do automatyzacji kontaktu z klie
@@ -3076,7 +2726,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:788217-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Dostawa sprzętu serwerowego wraz z oprogramowaniem
@@ -3089,7 +2739,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:792118-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Zakup rozwiązania wysoko wydajnościowego przeznaczon
@@ -3103,7 +2753,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793040-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: ”Zakup Licencji czasowych do oprogramowania NetWorke
@@ -3117,7 +2767,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793203-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Dostawa wyposażenia oraz pomocy dydaktycznych przezna
@@ -3131,7 +2781,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:798367-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Dostawa pracowni toczenia i frezowania\, pracowni robo
@@ -3145,7 +2795,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:805752-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Zaprojektowanie\, wybudowanie i uruchomienie Instalacj
@@ -3159,7 +2809,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817197-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: System klasy ERP w obszarze budżetowo-finansowo-księ
@@ -3173,7 +2823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819192-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Zakup usług telekomunikacyjnych sieci WAN
@@ -3186,7 +2836,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824198-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Dostawa sprzętu do Centrum Nauki i Techniki EC1 w Ło
@@ -3200,7 +2850,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831003-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: UTRZYMANIE\, ROZWÓJ\, OPIEKA UTRZYMANIOWO-SERWISOWA I
@@ -3214,7 +2864,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:832964-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Wybór dostawcy usługi Security Operations Center (SO
@@ -3228,7 +2878,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836867-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Przygotowanie i wdrożenie nowego Portalu „Jakość 
@@ -3242,7 +2892,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:837257-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Zakup pakietu wsparcia producenta dla infrastruktury O
@@ -3256,7 +2906,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:838185-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: „E – Zdrowie – modernizacja infrastruktury IT w 
@@ -3270,7 +2920,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844022-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Deadline: Zakup usług opracowania i wdrożenia e-usług” real
@@ -3283,8 +2933,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/844022-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:848126-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Świadczenie usługi wsparcia technicznego dla licencj
+ i bazy danych
+DESCRIPTION:Buyer: Wojskowy Instytut Medyczny – Państwowy Instytut Ba
+ dawczy. Estimated value: n/a. Offer deadline: 2026-12-16. Notice: https:
+ //ted.europa.eu/en/notice/-/detail/848126-2026 . Worried about qualifica
+ tion traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848126-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:766102-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Zakup sprzętu komputerowego dla Katowickiego Centrum 
@@ -3298,7 +2962,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793224-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgo
@@ -3313,7 +2977,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793397-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Dostawa i montaż tablic przystankowych w technologii 
@@ -3327,7 +2991,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794974-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Serwis systemów TELCO w PGE Gryfino Dolna Odra sp. z 
@@ -3341,7 +3005,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:799760-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Przeprowadzenie analizy przedwdrożeniowej\, przygotow
@@ -3355,7 +3019,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:804285-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Budowa i wdrożenie Systemu Wymiany Informacji Między
@@ -3369,7 +3033,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817131-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Zakup i wdrożenie systemu klasy ERP w obszarze HR (ka
@@ -3383,7 +3047,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833051-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Dostawa i wdrożenie systemu zarządzania danymi klini
@@ -3397,7 +3061,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:837224-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Świadczenie opieki serwisowej i powdrożeniowej syste
@@ -3411,7 +3075,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:838423-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Zakup licencji czasowych RHEL wraz z serwisem oprogram
@@ -3425,7 +3089,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:838835-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: Budowa innowacyjnego i kompleksowego systemu elektroni
@@ -3439,7 +3103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841511-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Deadline: PN-87/26- Wdrożenie systemu e-usług poziomu dojrzalo
@@ -3453,8 +3117,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/841511-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:848154-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: DOSTAWA KOMPLEKSOWEGO ROZWIĄZANIA INFORMATYCZNEGO DO 
+ OBSŁUGI STREFY PŁATNEGO PARKOWANIA ORAZ ZAJĘCIA PASA DROG
+DESCRIPTION:Buyer: Gdańskie Centrum Informatyczne. Estimated value: n/a
+ . Offer deadline: 2026-12-17. Notice: https://ted.europa.eu/en/notice/-/
+ detail/848154-2026 . Worried about qualification traps? Free check of th
+ is tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848154-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:790642-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Usługa świadczenia asysty technicznej na system opł
@@ -3468,7 +3146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791015-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Usługa całodobowego zarządzania systemami i infrast
@@ -3482,7 +3160,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:791549-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Kompleksowa obsługa informatyczna GDDKiA Oddział w O
@@ -3496,7 +3174,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793392-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Dostawa i wdrożenie zaawansowanej platformy do komple
@@ -3510,7 +3188,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794215-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Rozwój cyfrowych systemów RIS/PACS poprzez dostarcze
@@ -3525,7 +3203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:794557-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Usługa całodobowego zarządzania systemami i infrast
@@ -3539,7 +3217,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:797908-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Rozbudowa Inteligentnego Systemu Transportowego (ITS) 
@@ -3553,7 +3231,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:803492-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Dostawa wsparcia SWMA i HWMA dla biblioteki taśmowej 
@@ -3567,7 +3245,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:804666-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Zakup sprzętu\, licencji oraz oprogramowania wraz z w
@@ -3582,7 +3260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:806066-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Dostawa licencji oprogramowań dla jednostek AGH - KC-
@@ -3596,7 +3274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:807268-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: wybór podmiotu obsługującego realizację zakupu ora
@@ -3610,7 +3288,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816304-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Dzierżawa urządzeń wielofunkcyjnych na potrzeby Wyd
@@ -3624,7 +3302,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822461-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Standaryzacja stanowisk do elektronicznej rejestracji 
@@ -3638,7 +3316,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824939-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Zaprojektowanie (w zakresie branży srk) i kompleksowe
@@ -3652,7 +3330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829940-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Dostawa i wdrożenie zaawansowanej platformy do komple
@@ -3666,7 +3344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836955-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Kompleksowa usługa wdrożenia Uniwersyteckiego System
@@ -3681,7 +3359,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:840203-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Zakup i dostawa firewalli aplikacji webowych (WAF) wra
@@ -3695,7 +3373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843015-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Rozbudowa systemu PACS NetRAAD o stacje robocze\, lice
@@ -3710,7 +3388,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843166-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Cyfryzacja usług komunalnych oraz sposobu obsługi kl
@@ -3725,7 +3403,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844017-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Podniesienie poziomu cyberbezpieczeństwa w ramach pro
@@ -3739,7 +3417,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845011-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Deadline: Zakup usługi eksperckiego wsparcia technicznego i mer
@@ -3753,7 +3431,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:804961-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: „Dostawa systemów informatycznych” w ramach proje
@@ -3767,7 +3445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:807414-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Przedłużenie wsparcia dla systemu NDR (Network Detec
@@ -3781,7 +3459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:807666-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Usługa administrowania i zarządzania siecią kompute
@@ -3795,7 +3473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:811804-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Wsparcie wydajnego gospodarowania zasobami wodnymi w G
@@ -3809,7 +3487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:813412-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Usługa dostępu do systemu kafeteryjnego dla pracowni
@@ -3823,7 +3501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814174-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Świadczenie usługi wsparcia technicznego dla środow
@@ -3837,7 +3515,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817196-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Udzielenie Zamawiającemu licencji do Systemu wspieraj
@@ -3851,7 +3529,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:818580-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Zaprojektowanie\, wytworzenie\, konfiguracja\, wdroże
@@ -3866,7 +3544,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:828313-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: ZK-DZP.48.2026 - Budowa budynku dydaktycznego Wydział
@@ -3880,7 +3558,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830107-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Zakup tabletów\, akcesoriów\, aplikacji MDM wraz z i
@@ -3895,7 +3573,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831810-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Budowa nowej zajezdni tramwajowej przy ul. Szosa Bydgo
@@ -3910,7 +3588,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842235-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Deadline: Utrzymanie i rozwój systemu informatycznego EBS przez
@@ -3923,8 +3601,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/842235-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:848858-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Dostawa i odnowienie licencji\, w ramach programu Micr
+ osoft Enrollment for Education Solutions (EES) dla Uniwe
+DESCRIPTION:Buyer: Uniwersytet Gdański. Estimated value: n/a. Offer dea
+ dline: 2026-12-21. Notice: https://ted.europa.eu/en/notice/-/detail/8488
+ 58-2026 . Worried about qualification traps? Free check of this tender: 
+ https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848858-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:802823-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Skanowanie fotogrametrycznych zdjęć lotniczych pocho
@@ -3938,7 +3630,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:808981-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Dostawa subskrypcji licencji oprogramowania dedykowane
@@ -3952,7 +3644,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:810628-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Dostawa instalacji fotowoltaicznych i magazynów energ
@@ -3966,7 +3658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816014-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Aktualizacja Platformy Cyfrowej PAN Biblioteki Kórnic
@@ -3980,7 +3672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816626-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Zakup stacji komputerowej (PC) wraz z oprogramowaniem 
@@ -3994,7 +3686,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821966-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Aktualizacja licencji oprogramowania Microsoft
@@ -4007,7 +3699,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830836-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Zakup usługi opieki serwisowej dla oprogramowania SAP
@@ -4021,7 +3713,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845764-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Deadline: Obsługa techniczna nieruchomości Centrum Nauki Koper
@@ -4035,7 +3727,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:777676-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Rozwój i świadczenie III linii wsparcia dla Systemu 
@@ -4049,7 +3741,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:799754-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: Zakup\, montaż i uruchomienie zespołu taśmociągów
@@ -4063,7 +3755,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:805016-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Deadline: “Rozbudowa NGFW - Linia CI/CD”\, znak postępowani
@@ -4077,7 +3769,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816028-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Asystę techniczną dla posiadanych licencji oprogramo
@@ -4091,7 +3783,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816572-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: „Montaż magazynów energii na terenie Gminy Chynów
@@ -4105,7 +3797,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816909-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Dostawa komputerów oraz UTM dla Starostwa Powiatowego
@@ -4119,7 +3811,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817342-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Dostęp do nowych wersji oraz świadcznie opieki serwi
@@ -4133,7 +3825,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817379-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: usługi administrowania infrastrukturą informatyczną
@@ -4148,7 +3840,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820916-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Cyfryzacja materiałów państwowego zasobu geodezyjne
@@ -4162,7 +3854,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821811-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: WZP.262.120.2026.MC
@@ -4175,7 +3867,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822801-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Przedmiotem zamówienia jest dostawa serwerów oblicze
@@ -4190,7 +3882,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822912-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: „Dostawa komputerów przenośnych (laptopów) wraz z
@@ -4204,7 +3896,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824541-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Świadczenie usług w zakresie transmisji danych i zap
@@ -4218,7 +3910,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827118-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Obsługa administracyjna oraz eksploatacyjna infrastru
@@ -4232,7 +3924,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:827449-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Świadczenie usług: serwisu\, Hotline i modyfikacji e
@@ -4246,7 +3938,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829024-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Dostawa licencji\, wdrożenie\, konfiguracja oraz utrz
@@ -4260,7 +3952,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829393-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Świadczenie usług opieki autorskiej\, eksploatacyjne
@@ -4274,7 +3966,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833011-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Świadczenie usług opieki autorskiej\, eksploatacyjne
@@ -4288,7 +3980,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:834902-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Rozbudowa systemu kontroli dostępu do sieci HPE Aruba
@@ -4302,7 +3994,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835160-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Deadline: Realizacja usług w ramach projektu INTERCEP\, obejmuj
@@ -4317,7 +4009,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:806612-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Usługa asysty technicznej serwisów internetowych Urz
@@ -4331,7 +4023,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814786-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, wyposażenia multimed
@@ -4345,7 +4037,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:816760-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Zakup oprogramowania\, wdrożenie i uruchomienie e-us
@@ -4359,7 +4051,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817827-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Sprzedaż wraz z dostarczeniem\, montażem i uruchomie
@@ -4373,7 +4065,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:818488-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Opracowanie dokumentacji przygotowawczej wraz z nadzor
@@ -4387,7 +4079,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820338-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa pakietu subskrypcji usług komunikacyjnych\, b
@@ -4401,7 +4093,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:820521-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa\, wdrożenie oraz zapewnienie wsparcia technic
@@ -4415,7 +4107,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821070-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Wykonanie aplikacji multimedialnej VR w projekcie Zawo
@@ -4429,7 +4121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:821904-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Zakup i dostawa jednostki centralnej (PC) na potrzeby 
@@ -4443,7 +4135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822110-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Zakup usług informatycznych w zakresie wsparcia techn
@@ -4457,7 +4149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824087-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa sprzętu komputerowego w podziale na 3 części
@@ -4470,7 +4162,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:824403-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: „Świadczenie usługi nadzoru inwestorskiego przy re
@@ -4484,7 +4176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:826491-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa komputerów przenośnych\, monitorów oraz opr
@@ -4498,7 +4190,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:828859-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Świadczenie obsługi serwisowej i prac rozwojowych sy
@@ -4512,7 +4204,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829394-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Doposażenie pracowni w Zespole Szkół Ponadpodstawow
@@ -4527,7 +4219,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830181-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Świadczenie usług wsparcia technicznego środowiska 
@@ -4541,7 +4233,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:834848-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Deadline: Dostawa i wdrożenie systemu klasy ERP
@@ -4554,7 +4246,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:814961-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Wyposażenie pracowni specjalistycznych w ramach zadan
@@ -4568,7 +4260,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:817547-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Zakup licencji subskrypcyjnych i wsparcia producenta F
@@ -4582,7 +4274,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:818626-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Dostawa serwerów NAS
@@ -4595,7 +4287,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:819588-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Wykonanie dokumentacji projektowej dla zadania pn.: 
@@ -4609,7 +4301,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825439-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Dostawa wyposażenia Centrum Technologii i Nauk Oblicz
@@ -4623,7 +4315,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829536-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Dostawa pracowni toczenia i frezowania\, pracowni robo
@@ -4637,7 +4329,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829927-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: „Dostawa pakietów wsparcia producenta oraz przedłu
@@ -4651,7 +4343,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829956-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Świadczenie usług wsparcia i serwisu bieżącego ora
@@ -4665,7 +4357,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830705-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Dostawa sprzętu sieciowego: serwerów i urządzeń si
@@ -4679,7 +4371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833552-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Deadline: Stworzenie cyfrowych transkrypcji i edycji nutowych dl
@@ -4693,7 +4385,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:833891-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Deadline: Zakup oprogramowania do zarządzania Zakładem Patomor
@@ -4707,7 +4399,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:822532-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Wytworzenie i udostępnienie e-usług publicznych oraz
@@ -4721,7 +4413,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:829296-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Usługa dostępu do systemu w celu usprawnienia proces
@@ -4735,7 +4427,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:830375-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: „Odnawialne źródła energii w Klastrze Energii Pow
@@ -4749,7 +4441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831110-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Budowa systemu bezpieczeństwa i zwiększenie operacyj
@@ -4763,7 +4455,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831361-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Rozbudowa oraz modernizacja infrastruktury informatycz
@@ -4778,7 +4470,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:834407-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: CRZP/268/009/D/26 Dostawa sprzętu komputerowego na po
@@ -4792,7 +4484,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:837222-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Usługi serwisowe infrastruktury serwerowej Uniwersyte
@@ -4806,7 +4498,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:838686-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Kompleksowa obsługa kampanii edukacyjno-informacyjnej
@@ -4820,7 +4512,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:839233-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Dostawa subskrypcji oprogramowania oraz usług chmurow
@@ -4834,7 +4526,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841950-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Dostawa sprzętu elektronicznego w ramach projektu „
@@ -4849,7 +4541,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843841-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Świadczenie usługi wsparcia technicznego dla licencj
@@ -4863,7 +4555,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845224-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: "Zakup i dostawa narzędzi doradztwa zawodowego w post
@@ -4878,7 +4570,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845231-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:Deadline: Dostawa wyposażenia dydaktycznego do Centrum Kształc
@@ -4891,8 +4583,22 @@ URL:https://ted.europa.eu/en/notice/-/detail/845231-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:848772-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Sporządzanie i dostarczanie całodziennego wyżywieni
+ a dla pacjentów w Szpitalu Powiatowym w Jarocinie.
+DESCRIPTION:Buyer: „Szpital Powiatowy w Jarocinie” Sp. z o.o.. Estim
+ ated value: n/a. Offer deadline: 2027-01-04. Notice: https://ted.europa.
+ eu/en/notice/-/detail/848772-2026 . Worried about qualification traps? F
+ ree check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848772-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:806229-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Przebudowa stacji 110/15 kV Maszewo
@@ -4905,7 +4611,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825385-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Dostawa sprzętu komputerowego w ramach programu Tarno
@@ -4919,7 +4625,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835615-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Sprzedaż wraz z dostarczeniem\, montażem i uruchomie
@@ -4933,7 +4639,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835729-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Dostawa oraz wdrożenie systemu do kompleksowego zarz
@@ -4947,7 +4653,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:835915-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Dostawa licencji wraz z usługą wsparcia dla systemu 
@@ -4961,7 +4667,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:839695-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: zakup zestawów komputerowych na potrzeby Centrali NFZ
@@ -4974,7 +4680,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:839995-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Zakup licencji czasowych Systemu Obsługi Zgłoszeń i
@@ -4988,7 +4694,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:840969-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Rozwój i świadczenie III linii wsparcia dla Systemu 
@@ -5002,7 +4708,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:841378-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Rozbudowa systemu HIS CliniNET o moduł akwizycji elek
@@ -5017,7 +4723,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842475-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Zakup subskrypcji usługi utrzymania platformy Call Ce
@@ -5031,7 +4737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:843870-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:Deadline: Świadczenie usług serwisowych dla urządzeń produkc
@@ -5045,8 +4751,21 @@ URL:https://ted.europa.eu/en/notice/-/detail/843870-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:850526-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Usługi maintenance dla produktów Oracle
+DESCRIPTION:Buyer: Miasto Stołeczne Warszawa. Estimated value: n/a. Off
+ er deadline: 2027-01-05. Notice: https://ted.europa.eu/en/notice/-/detai
+ l/850526-2026 . Worried about qualification traps? Free check of this te
+ nder: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/850526-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:822311-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: DOSTAWA I URUCHOMIENIE MOBILNYCH\, AUTONOMICZNYCH STAC
@@ -5060,7 +4779,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:836617-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Wykonanie kontentu multimedialnego w ramach projektu p
@@ -5074,7 +4793,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:839521-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Usługa wsparcia serwisowego producenta oraz utrzymani
@@ -5088,7 +4807,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:840362-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Zakup dwóch macierzy dyskowych w ramach projektu „M
@@ -5102,7 +4821,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844733-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Deadline: Dostawa sprzętu komputerowego\, tabletów i infokiosku
@@ -5115,8 +4834,36 @@ URL:https://ted.europa.eu/en/notice/-/detail/844733-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:848733-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Świadczenie usług w zakresie nadzoru autorskiego i s
+ erwisu oprogramowania InfoMedica Plus i AMMS Plus firmy As
+DESCRIPTION:Buyer: Samodzielny Publiczny Zespół Opieki Zdrowotnej w Ś
+ widnicy. Estimated value: n/a. Offer deadline: 2027-01-07. Notice: https
+ ://ted.europa.eu/en/notice/-/detail/848733-2026 . Worried about qualific
+ ation traps? Free check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/848733-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:849570-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Zakup dwóch macierzy dyskowych w ramach projektu „M
+ ATRIX – zapewnienie wydajności i niezawodności KSI oraz sys
+DESCRIPTION:Buyer: KOMENDA GŁÓWNA POLICJI. Estimated value: n/a. Offer
+  deadline: 2027-01-07. Notice: https://ted.europa.eu/en/notice/-/detail/
+ 849570-2026 . Worried about qualification traps? Free check of this tend
+ er: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/849570-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:823635-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Świadczenie usługi polegającej na uruchomieniu\, za
@@ -5130,7 +4877,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:825671-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Zakup platformy kontenerowej
@@ -5143,7 +4890,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:834511-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Dostawa\, montaż i uruchomienie sprzętu/urządzeń k
@@ -5157,7 +4904,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844812-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Pełnienie funkcji Inżyniera Kontraktu nad realizacj
@@ -5171,7 +4918,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844835-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Deadline: Dzierżawa urządzeń wielofunkcyjnych na potrzeby Wyd
@@ -5185,7 +4932,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:715992-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Rozbudowa posiadanego systemu serwera aplikacyjnego sy
@@ -5199,7 +4946,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:802360-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: "System sprzedaży biletów i informacji pasażerskiej
@@ -5213,7 +4960,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:818418-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Zakup migracji Systemu Wspomagania Ekonomiki Zakładu 
@@ -5227,7 +4974,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:826432-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Dostawa urządzeń w ramach modernizacji systemów emi
@@ -5241,7 +4988,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:840767-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Utworzenie cyfrowego repozytorium wraz z portalem MGW 
@@ -5255,7 +5002,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:842368-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: ŚWIADCZENIE USŁUG KOMPLEKSOWEJ OBSŁUGI INFORMATYCZN
@@ -5269,7 +5016,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:844141-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Deadline: Świadczenie usługi polegającej na uruchomieniu\, za
@@ -5283,7 +5030,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:718566-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Dostawa oprogramowania do wykrywania i zarządzania po
@@ -5297,7 +5044,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:845726-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Deadline: Wyłonienie Wykonawcy w zakresie dostawy subskrypcji S
@@ -5310,8 +5057,50 @@ URL:https://ted.europa.eu/en/notice/-/detail/845726-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:847806-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Zakup usługi nadzoru autorskiego oraz serwisu oprogra
+ mowania InfoMedica na okres 24 miesięcy
+DESCRIPTION:Buyer: Państwowy Instytut Medyczny Ministerstwa Spraw Wewn
+ ętrznych i Administracji. Estimated value: 1\,026\,720 PLN. Offer deadl
+ ine: 2027-01-12. Notice: https://ted.europa.eu/en/notice/-/detail/847806
+ -2026 . Worried about qualification traps? Free check of this tender: ht
+ tps://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/847806-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:850027-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Wykonanie dokumentacji projektowej dla zadania pn.: 
+ „Odbudowa ubezpieczeń koryta rzeki Odry. Usuwanie szkód po
+DESCRIPTION:Buyer: Państwowe Gospodarstwo Wodne Wody Polskie. Estimated
+  value: n/a. Offer deadline: 2027-01-12. Notice: https://ted.europa.eu/e
+ n/notice/-/detail/850027-2026 . Worried about qualification traps? Free 
+ check of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/850027-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:850379-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Deadline: Dostawa serwerów
+DESCRIPTION:Buyer: Uniwersytet Śląski w Katowicach. Estimated value: n
+ /a. Offer deadline: 2027-01-12. Notice: https://ted.europa.eu/en/notice/
+ -/detail/850379-2026 . Worried about qualification traps? Free check of 
+ this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/850379-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:717080-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: Dostawa oprogramowania do zarządzania i monitorowania
@@ -5325,7 +5114,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:846321-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Deadline: Rozbudowa systemów ManageEngine wraz ze wsparciem tec
@@ -5338,8 +5127,21 @@ URL:https://ted.europa.eu/en/notice/-/detail/846321-2026
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:847096-2026@byzform.com
+DTSTAMP:20261207T065947Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: przetarg nieograniczony
+DESCRIPTION:Buyer: "EC1 Łódź - Miasto Kultury" w Łodzi. Estimated va
+ lue: n/a. Offer deadline: 2027-01-15. Notice: https://ted.europa.eu/en/n
+ otice/-/detail/847096-2026 . Worried about qualification traps? Free che
+ ck of this tender: https://byzform.com/
+URL:https://ted.europa.eu/en/notice/-/detail/847096-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:839124-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Deadline: Zakup nowych zeroemisyjnych\, elektrycznych autobusów
@@ -5353,7 +5155,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:831664-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Deadline: Zakup i wdrożenie systemu finansowo-księgowego
@@ -5366,7 +5168,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:793337-2026@byzform.com
-DTSTAMP:20261204T130249Z
+DTSTAMP:20261207T065947Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Deadline: Podróż na Wschód – nowa oferta kulturalna Muzeum 
